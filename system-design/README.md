@@ -1,6 +1,12 @@
 # System Design Questions — Interview Study Guides
 
+[← Back to `0-to-100-eng` Hub](../README.md)
+
+> **Progress:** **31 / 105** guides published (`01–16` FinTech ✅ · `17–26` Data Platforms & Streaming ✅ · `27–31` Storage & Security 🚧)
+
 Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guides optimized for both desktop and mobile GitHub reading, complete with compact ASCII diagrams (`<= 78` chars wide), data models, API contracts, architectural deep dives, trade-off matrices, failure modes, curveball Q&As, and 30-second quick-recall cheat sheets.
+
+**Quick Jump:** [1. FinTech (16/16)](#1-fintech-banking-trading--payments) · [2. Data Platforms (10/10)](#2-data-platforms-lakehouse-streaming--big-data-infrastructure) · [3. Storage & Security (5/9)](#3-backup-security-storage--core-infrastructure) · [4. Multi-Tenant SaaS](#4-multi-tenant-saas-enterprise-platforms--cloud-workflows) · [5. E-Commerce](#5-e-commerce-retail-inventory--logistics) · [6. Collab & Media](#6-real-time-collaboration-creative-assets--media-streaming) · [7. Social & Geo](#7-messaging-social-feeds-search--geospatial-systems) · [8. Distributed Blocks](#8-core-distributed-systems-building-blocks) · [9. AI/LLM/RAG](#9-modern-ai-llm-rag--agentic-systems-20252026) · [10. LLD](#10-high-frequency-low-level-design-lld--concurrency-systems)
 
 ## Company Focus Quick-Index
 

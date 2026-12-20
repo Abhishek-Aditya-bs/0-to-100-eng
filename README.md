@@ -1,38 +1,74 @@
 # 0-to-100-eng
 
-An open, mobile-friendly engineering preparation & deep-dive study hub covering **System Design (HLD)**, **Low-Level Design (LLD) & Concurrency**, **DSA / LeetCode**, and **Technical Reading Docs**.
+> **An open, mobile-friendly software engineering study hub** — System Design (HLD), Low-Level Design (LLD) & Concurrency, DSA / LeetCode, and deep-dive technical reading docs.
 
-Every guide is written as a cohesive engineering narrative with compact plain-text ASCII diagrams (`<= 78` chars wide) so it renders cleanly on both desktop browsers and the GitHub mobile app.
+Built for crisp reading on both **desktop browsers** and the **GitHub mobile app**: every guide follows a cohesive engineering narrative with compact plain-text ASCII diagrams (`<= 78` chars wide), concrete back-of-the-envelope math, schemas, trade-off matrices, failure playbooks, and 30-second cheat sheets.
 
 ---
 
-## Repository Tracks
+## Tracks Overview
 
-| Track | Folder | Status | What's Inside |
+| Track | Entry Point | Progress | Focus |
 | :--- | :--- | :---: | :--- |
-| **System Design (HLD)** | [`system-design/`](system-design/README.md) | **11 / 105** | End-to-end interview walkthroughs, sizing math, schemas, APIs, trade-off matrices, failure modes, curveballs & 30s cheat sheets |
-| **Low-Level Design (LLD)** | [`lld/`](lld/README.md) | Coming Soon | Class diagrams, design patterns, thread-safe concurrency primitives & clean code skeletons |
-| **DSA & LeetCode** | [`dsa-leetcode/`](dsa-leetcode/README.md) | Coming Soon | Pattern playbooks, complexity breakdowns & clean reference solutions |
-| **Reading Docs & Notes** | [`reading-docs/`](reading-docs/README.md) | **1 Doc** | Distributed systems deep dives, data engineering masterclasses, architecture teardowns & book notes |
+| **System Design (HLD)** | [`system-design/`](system-design/README.md) | **31 / 105** | 105 staff-level interview guides across 10 domains + Company Focus Index |
+| **Reading Docs & Notes** | [`reading-docs/`](reading-docs/README.md) | **1 Masterclass** | Distributed systems papers, data engineering handbooks & architecture teardowns |
+| **Low-Level Design (LLD)** | [`lld/`](lld/README.md) | Coming Soon | Class diagrams, design patterns, concurrency primitives & machine coding |
+| **DSA & LeetCode** | [`dsa-leetcode/`](dsa-leetcode/README.md) | Coming Soon | Algorithm pattern playbooks, complexity trade-offs & clean templates |
 
 ---
 
-## Latest Published Guides — System Design (`01–11`)
+## Repository Map
 
-### 1. FinTech, Banking, Trading & Payments
+```text
+0-to-100-eng/
+├── system-design/
+│   ├── README.md                                  # Full 105-guide index
+│   ├── 01-fintech-banking-trading-payments/       # Guides 01-16 (16/16)
+│   ├── 02-data-platforms-lakehouse-streaming/     # Guides 17-26 (10/10)
+│   └── 03-backup-security-storage-infra/          # Guides 27-31 (5/9)
+├── reading-docs/
+│   ├── README.md                                  # Reading docs index
+│   └── 01-data-engineering-pyspark-...md          # Data Eng Masterclass
+├── lld/                                           # Upcoming LLD track
+└── dsa-leetcode/                                  # Upcoming DSA track
+```
 
-| # | Guide | Target Companies |
-| :---: | :--- | :--- |
-| 01 | [Design a Global Payment Network & Card Authorization System (like Visa)](system-design/01-fintech-banking-trading-payments/01-global-payment-network-card-authorization.md) | JPMorgan Chase, Goldman Sachs, Apple, Stripe, Amazon |
-| 02 | [Design an Idempotent Payment Processing Gateway (Handling Retries & Timeouts)](system-design/01-fintech-banking-trading-payments/02-idempotent-payment-processing-gateway.md) | JPMorgan Chase, Goldman Sachs, Stripe, Amazon, Intuit |
-| 03 | [Design a Recurring Billing & Subscription Management System](system-design/01-fintech-banking-trading-payments/03-recurring-billing-subscription-management.md) | Amazon, Intuit, Adobe, Salesforce, Microsoft |
-| 04 | [Design a Distributed Double-Entry Financial Ledger & Account Balance Service](system-design/01-fintech-banking-trading-payments/04-distributed-double-entry-financial-ledger.md) | JPMorgan Chase, Goldman Sachs, Stripe, Intuit, Microsoft |
-| 05 | [Design a Real-Time Foreign Exchange (FX) Pricing, Rate-Lock & Conversion Engine](system-design/01-fintech-banking-trading-payments/05-realtime-fx-pricing-rate-lock-conversion-engine.md) | Goldman Sachs, JPMorgan Chase, Stripe |
-| 06 | [Design a Low-Latency Stock/FX Order Matching Engine & Order Book](system-design/01-fintech-banking-trading-payments/06-low-latency-order-matching-engine-order-book.md) | Goldman Sachs, JPMorgan Chase |
-| 07 | [Design a High-Throughput Real-Time Market Data Ingestion & Distribution Pipeline](system-design/01-fintech-banking-trading-payments/07-realtime-market-data-ingestion-distribution-pipeline.md) | Goldman Sachs, JPMorgan Chase |
-| 08 | [Design an Automated Trade Reconciliation Pipeline (Internal Books vs. Exchanges)](system-design/01-fintech-banking-trading-payments/08-automated-trade-reconciliation-pipeline.md) | Goldman Sachs, JPMorgan Chase |
-| 09 | [Design a Real-Time Payment Fraud Detection & Risk Scoring Pipeline (like Apple Pay)](system-design/01-fintech-banking-trading-payments/09-realtime-payment-fraud-detection-risk-scoring.md) | Apple, JPMorgan Chase, Goldman Sachs, Stripe, Amazon |
-| 10 | [Design a Payment System Working Under Offline / Intermittent Connectivity](system-design/01-fintech-banking-trading-payments/10-offline-intermittent-payment-system.md) | Apple, Walmart, Amazon |
-| 11 | [Design a Cross-Border Payment & Settlement Architecture (ISO 20022 / SWIFT)](system-design/01-fintech-banking-trading-payments/11-cross-border-payment-settlement-iso20022-swift.md) | JPMorgan Chase, Goldman Sachs, Stripe |
+---
 
-Browse the complete **105-problem roadmap & Company Focus Quick-Index** in [`system-design/README.md`](system-design/README.md).
+## System Design Progress (`31 / 105`)
+
+Browse every individual problem statement and the **Company Focus Quick-Index** in [`system-design/README.md`](system-design/README.md).
+
+| # | Domain | Guides | Done | Browse |
+| :---: | :--- | :---: | :---: | :--- |
+| 01 | **FinTech, Banking, Trading & Payments** | `01–16` | **16 / 16** ✅ | [Index](system-design/README.md#1-fintech-banking-trading--payments) · [Folder](system-design/01-fintech-banking-trading-payments) |
+| 02 | **Data Platforms, Lakehouse, Streaming & Big Data** | `17–26` | **10 / 10** ✅ | [Index](system-design/README.md#2-data-platforms-lakehouse-streaming--big-data-infrastructure) · [Folder](system-design/02-data-platforms-lakehouse-streaming) |
+| 03 | **Backup, Security, Storage & Core Infrastructure** | `27–35` | **5 / 9** 🚧 | [Index](system-design/README.md#3-backup-security-storage--core-infrastructure) · [Folder](system-design/03-backup-security-storage-infra) |
+| 04 | Multi-Tenant SaaS, Enterprise Platforms & Workflows | `36–44` | `0 / 9` ⏳ | [Index](system-design/README.md#4-multi-tenant-saas-enterprise-platforms--cloud-workflows) |
+| 05 | E-Commerce, Retail, Inventory & Logistics | `45–54` | `0 / 10` ⏳ | [Index](system-design/README.md#5-e-commerce-retail-inventory--logistics) |
+| 06 | Real-Time Collaboration, Creative Assets & Media | `55–62` | `0 / 8` ⏳ | [Index](system-design/README.md#6-real-time-collaboration-creative-assets--media-streaming) |
+| 07 | Messaging, Social Feeds, Search & Geospatial | `63–73` | `0 / 11` ⏳ | [Index](system-design/README.md#7-messaging-social-feeds-search--geospatial-systems) |
+| 08 | Core Distributed Systems Building Blocks | `74–83` | `0 / 10` ⏳ | [Index](system-design/README.md#8-core-distributed-systems-building-blocks) |
+| 09 | Modern AI, LLM, RAG & Agentic Systems (2025–2026) | `84–95` | `0 / 12` ⏳ | [Index](system-design/README.md#9-modern-ai-llm-rag--agentic-systems-20252026) |
+| 10 | High-Frequency LLD & Concurrency Systems | `96–105` | `0 / 10` ⏳ | [Index](system-design/README.md#10-high-frequency-low-level-design-lld--concurrency-systems) |
+
+---
+
+## Featured Reading Docs
+
+- [01. Distributed Data Engineering, PySpark, Hadoop, Iceberg & Talend Migrations](reading-docs/01-data-engineering-pyspark-hadoop-iceberg-talend-masterclass.md) — PySpark internals, HDFS/YARN, Hive vs. Iceberg V3, Talend-to-PySpark migrations, Databricks vs. Snowflake, Airflow 3.0 / dbt / Flink.
+
+---
+
+## How Each System Design Guide Is Structured
+
+1. **Problem Overview & Core Architectural Tensions** — what makes the system hard at scale
+2. **Requirements & SLOs** — functional scope, latency/availability targets, and intentional exclusions
+3. **Back-of-the-Envelope Estimations** — math tied directly to architectural choices
+4. **Core Entities & Data Model** — storage engine selection, sharding keys, and concrete schemas
+5. **API & Protocol Contracts** — REST/gRPC/binary/event interfaces with idempotency semantics
+6. **High-Level Design (HLD)** — ASCII architecture diagram + numbered write/read walkthroughs
+7. **Deep Dives & Trade-Off Matrices** — 4–5 hardest bottlenecks compared cleanly with chosen designs
+8. **Failure Modes, Resiliency & Day-2 Ops** — outages, bulkheads, observability, security & compliance
+9. **Interviewer Curveballs** — 6 sharp follow-up questions with crisp answers
+10. **30-Second Quick-Recall Cheat Sheet** — high-signal table for fast pre-interview revision
