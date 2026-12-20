@@ -27,10 +27,10 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
 | 01 | ⏳ | Design a Global Payment Network & Card Authorization System (like Visa) | JPMorgan Chase, Goldman Sachs, Apple, Stripe, Amazon | FinTech & Core Payments |
-| 02 | ⏳ | Design an Idempotent Payment Processing Gateway (Handling Retries & Timeouts) | JPMorgan Chase, Goldman Sachs, Stripe, Amazon, Intuit | FinTech & Core Payments |
+| 02 | ✅ | [Design an Idempotent Payment Processing Gateway (Handling Retries & Timeouts)](01-fintech-banking-trading-payments/02-idempotent-payment-processing-gateway.md) | JPMorgan Chase, Goldman Sachs, Stripe, Amazon, Intuit | FinTech & Core Payments |
 | 03 | ✅ | [Design a Recurring Billing & Subscription Management System](01-fintech-banking-trading-payments/03-recurring-billing-subscription-management.md) | Amazon, Intuit, Adobe, Salesforce, Microsoft | FinTech & Enterprise SaaS |
 | 04 | ⏳ | Design a Distributed Double-Entry Financial Ledger & Account Balance Service | JPMorgan Chase, Goldman Sachs, Stripe, Intuit, Microsoft | Core Banking & FinTech |
-| 05 | ⏳ | Design a Real-Time Foreign Exchange (FX) Pricing, Rate-Lock & Conversion Engine | Goldman Sachs, JPMorgan Chase, Stripe | Investment Banking & FX |
+| 05 | ✅ | [Design a Real-Time Foreign Exchange (FX) Pricing, Rate-Lock & Conversion Engine](01-fintech-banking-trading-payments/05-realtime-fx-pricing-rate-lock-conversion-engine.md) | Goldman Sachs, JPMorgan Chase, Stripe | Investment Banking & FX |
 | 06 | ⏳ | Design a Low-Latency Stock/FX Order Matching Engine & Order Book | Goldman Sachs, JPMorgan Chase | Capital Markets & Trading |
 | 07 | ⏳ | Design a High-Throughput Real-Time Market Data Ingestion & Distribution Pipeline | Goldman Sachs, JPMorgan Chase | Capital Markets & Trading |
 | 08 | ✅ | [Design an Automated Trade Reconciliation Pipeline (Internal Books vs. Exchanges)](01-fintech-banking-trading-payments/08-automated-trade-reconciliation-pipeline.md) | Goldman Sachs, JPMorgan Chase | Capital Markets & Banking |
