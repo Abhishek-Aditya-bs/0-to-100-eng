@@ -38,9 +38,9 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 10 | ✅ | [Design a Payment System Working Under Offline / Intermittent Connectivity](01-fintech-banking-trading-payments/10-offline-intermittent-payment-system.md) | Apple, Walmart, Amazon | Edge FinTech & Payments |
 | 11 | ✅ | [Design a Cross-Border Payment & Settlement Architecture (ISO 20022 / SWIFT)](01-fintech-banking-trading-payments/11-cross-border-payment-settlement-iso20022-swift.md) | JPMorgan Chase, Goldman Sachs, Stripe | Global Banking Rails |
 | 12 | ✅ | [Design a Unified Payments Interface (UPI) / Real-Time P2P Transfer System](01-fintech-banking-trading-payments/12-upi-realtime-p2p-transfer-system.md) | Microsoft, JPMorgan Chase, Amazon, Google | Real-Time Payments |
-| 13 | ⏳ | Design a Merchant Payout & Batch Disbursement System | Stripe, Intuit, Amazon, JPMorgan Chase | FinTech & Payments |
-| 14 | ⏳ | Design a High-Scale Tax Filing & Financial Transaction Pipeline (Peak Deadline Traffic) | Intuit, JPMorgan Chase | FinTech & Tax/Accounting |
-| 15 | ⏳ | Design an Immutable Financial Audit Trail & Regulatory Record Retention System | JPMorgan Chase, Goldman Sachs, Intuit, Salesforce | Banking Compliance & Audit |
+| 13 | ✅ | [Design a Merchant Payout & Batch Disbursement System](01-fintech-banking-trading-payments/13-merchant-payout-batch-disbursement-system.md) | Stripe, Intuit, Amazon, JPMorgan Chase | FinTech & Payments |
+| 14 | ✅ | [Design a High-Scale Tax Filing & Financial Transaction Pipeline (Peak Deadline Traffic)](01-fintech-banking-trading-payments/14-high-scale-tax-filing-financial-transaction-pipeline.md) | Intuit, JPMorgan Chase | FinTech & Tax/Accounting |
+| 15 | ✅ | [Design an Immutable Financial Audit Trail & Regulatory Record Retention System](01-fintech-banking-trading-payments/15-immutable-financial-audit-trail-regulatory-retention.md) | JPMorgan Chase, Goldman Sachs, Intuit, Salesforce | Banking Compliance & Audit |
 | 16 | ✅ | [Design a Fleet Insurance / Bulk Enterprise Policy Onboarding Platform](01-fintech-banking-trading-payments/16-fleet-insurance-bulk-enterprise-policy-onboarding.md) | JPMorgan Chase, Salesforce | Enterprise FinTech & Insurance |
 
 ---
@@ -52,13 +52,13 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 17 | ✅ | [Design a Distributed ACID Transactional Storage Layer on Object Storage (like Delta Lake)](02-data-platforms-lakehouse-streaming/17-distributed-acid-transactional-storage-delta-lake.md) | Databricks, Amazon, Microsoft, Google | Data Lakehouse & Storage |
 | 18 | ✅ | [Design a Global Data Metadata & Fine-Grained Governance Catalog (like Unity Catalog)](02-data-platforms-lakehouse-streaming/18-global-data-metadata-governance-catalog-unity-catalog.md) | Databricks, Salesforce, Microsoft, Google | Data Platform & Governance |
 | 19 | ✅ | [Design a High-Throughput Real-Time File Auto-Loader & Streaming Ingestion Engine](02-data-platforms-lakehouse-streaming/19-realtime-file-auto-loader-streaming-ingestion-engine.md) | Databricks, Amazon, Google, Rubrik | Streaming & Data Ingestion |
-| 20 | ⏳ | Design a Disaggregated Distributed Shuffle Service for Compute Engines (like Spark) | Databricks, Google, Amazon, Microsoft | Distributed Compute |
-| 21 | ⏳ | Design a Real-Time Change Data Capture (CDC) & Multi-Region Data Sync Pipeline | Databricks, Goldman Sachs, Amazon, Uber | Data Streaming & Replication |
-| 22 | ⏳ | Design a Distributed Machine Learning Feature Store (Online + Offline Serving) | Databricks, Uber, Netflix, Google, Meta | ML/Data Infrastructure |
+| 20 | ✅ | [Design a Disaggregated Distributed Shuffle Service for Compute Engines (like Spark)](02-data-platforms-lakehouse-streaming/20-disaggregated-distributed-shuffle-service-spark.md) | Databricks, Google, Amazon, Microsoft | Distributed Compute |
+| 21 | ✅ | [Design a Real-Time Change Data Capture (CDC) & Multi-Region Data Sync Pipeline](02-data-platforms-lakehouse-streaming/21-realtime-cdc-multi-region-data-sync-pipeline.md) | Databricks, Goldman Sachs, Amazon, Uber | Data Streaming & Replication |
+| 22 | ✅ | [Design a Distributed Machine Learning Feature Store (Online + Offline Serving)](02-data-platforms-lakehouse-streaming/22-distributed-ml-feature-store-online-offline.md) | Databricks, Uber, Netflix, Google, Meta | ML/Data Infrastructure |
 | 23 | ⏳ | Design a Real-Time Ad Click Aggregation & Deduplication Analytics Pipeline | Google, Meta, Amazon, Apple | Stream Analytics & AdTech |
 | 24 | ⏳ | Design a Real-Time Top-K Trending Items / Sales / Gaming Leaderboard System | Microsoft, Google, Amazon, Walmart, Meta | Real-Time Stream Analytics |
-| 25 | ⏳ | Design a Scalable Log Tailing, Telemetry & Distributed Monitoring System (like Datadog) | Rubrik, Google, Microsoft, Amazon, Databricks | Observability & Telemetry |
-| 26 | ⏳ | Design a Real-Time Priority-Based Event Processing & Financial Dashboard System | Goldman Sachs, JPMorgan Chase, Databricks | Event-Driven Analytics |
+| 25 | ✅ | [Design a Scalable Log Tailing, Telemetry & Distributed Monitoring System (like Datadog)](02-data-platforms-lakehouse-streaming/25-scalable-log-tailing-telemetry-monitoring-datadog.md) | Rubrik, Google, Microsoft, Amazon, Databricks | Observability & Telemetry |
+| 26 | ✅ | [Design a Real-Time Priority-Based Event Processing & Financial Dashboard System](02-data-platforms-lakehouse-streaming/26-realtime-priority-event-processing-financial-dashboard.md) | Goldman Sachs, JPMorgan Chase, Databricks | Event-Driven Analytics |
 
 ---
 
@@ -68,7 +68,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | :---: | :---: | :--- | :--- | :--- |
 | 27 | ⏳ | Design a Terabyte-Scale Fault-Tolerant Distributed File Transfer Tool (Checkpointing & Resume) | Rubrik, Databricks, Google, Amazon | Data Infrastructure & Backup |
 | 28 | ⏳ | Design an Immutable Enterprise Backup, Chunk-Based Deduplication & Rapid Restore System | Rubrik, Amazon, Microsoft, Databricks | Data Security & Backup |
-| 29 | ⏳ | Design a Distributed File Integrity & Malware Tamper Detection System (Merkle Trees) | Microsoft, Rubrik, Google, Apple | Cloud Security & Storage |
+| 29 | ✅ | [Design a Distributed File Integrity & Malware Tamper Detection System (Merkle Trees)](03-backup-security-storage-infra/29-distributed-file-integrity-malware-tamper-detection-merkle.md) | Microsoft, Rubrik, Google, Apple | Cloud Security & Storage |
 | 30 | ⏳ | Design a Distributed Task & Worker Cluster Rebalancer (Preventing Hot-Spotting) | Rubrik, Databricks, Google, Amazon | Cluster Orchestration |
 | 31 | ⏳ | Design a Cloud Object Storage Service (like AWS S3) | Amazon, Google, Microsoft, Databricks, Rubrik | Cloud Storage Infrastructure |
 | 32 | ⏳ | Design a Content Delivery Network (CDN) from Scratch | Amazon, Netflix, Apple, Google, Adobe | Edge & Network Infrastructure |
