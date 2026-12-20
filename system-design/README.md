@@ -37,11 +37,11 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 09 | ✅ | [Design a Real-Time Payment Fraud Detection & Risk Scoring Pipeline (like Apple Pay)](01-fintech-banking-trading-payments/09-realtime-payment-fraud-detection-risk-scoring.md) | Apple, JPMorgan Chase, Goldman Sachs, Stripe, Amazon | FinTech Security & Risk |
 | 10 | ✅ | [Design a Payment System Working Under Offline / Intermittent Connectivity](01-fintech-banking-trading-payments/10-offline-intermittent-payment-system.md) | Apple, Walmart, Amazon | Edge FinTech & Payments |
 | 11 | ✅ | [Design a Cross-Border Payment & Settlement Architecture (ISO 20022 / SWIFT)](01-fintech-banking-trading-payments/11-cross-border-payment-settlement-iso20022-swift.md) | JPMorgan Chase, Goldman Sachs, Stripe | Global Banking Rails |
-| 12 | ⏳ | Design a Unified Payments Interface (UPI) / Real-Time P2P Transfer System | Microsoft, JPMorgan Chase, Amazon, Google | Real-Time Payments |
+| 12 | ✅ | [Design a Unified Payments Interface (UPI) / Real-Time P2P Transfer System](01-fintech-banking-trading-payments/12-upi-realtime-p2p-transfer-system.md) | Microsoft, JPMorgan Chase, Amazon, Google | Real-Time Payments |
 | 13 | ⏳ | Design a Merchant Payout & Batch Disbursement System | Stripe, Intuit, Amazon, JPMorgan Chase | FinTech & Payments |
 | 14 | ⏳ | Design a High-Scale Tax Filing & Financial Transaction Pipeline (Peak Deadline Traffic) | Intuit, JPMorgan Chase | FinTech & Tax/Accounting |
 | 15 | ⏳ | Design an Immutable Financial Audit Trail & Regulatory Record Retention System | JPMorgan Chase, Goldman Sachs, Intuit, Salesforce | Banking Compliance & Audit |
-| 16 | ⏳ | Design a Fleet Insurance / Bulk Enterprise Policy Onboarding Platform | JPMorgan Chase, Salesforce | Enterprise FinTech & Insurance |
+| 16 | ✅ | [Design a Fleet Insurance / Bulk Enterprise Policy Onboarding Platform](01-fintech-banking-trading-payments/16-fleet-insurance-bulk-enterprise-policy-onboarding.md) | JPMorgan Chase, Salesforce | Enterprise FinTech & Insurance |
 
 ---
 
@@ -49,9 +49,9 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
-| 17 | ⏳ | Design a Distributed ACID Transactional Storage Layer on Object Storage (like Delta Lake) | Databricks, Amazon, Microsoft, Google | Data Lakehouse & Storage |
+| 17 | ✅ | [Design a Distributed ACID Transactional Storage Layer on Object Storage (like Delta Lake)](02-data-platforms-lakehouse-streaming/17-distributed-acid-transactional-storage-delta-lake.md) | Databricks, Amazon, Microsoft, Google | Data Lakehouse & Storage |
 | 18 | ✅ | [Design a Global Data Metadata & Fine-Grained Governance Catalog (like Unity Catalog)](02-data-platforms-lakehouse-streaming/18-global-data-metadata-governance-catalog-unity-catalog.md) | Databricks, Salesforce, Microsoft, Google | Data Platform & Governance |
-| 19 | ⏳ | Design a High-Throughput Real-Time File Auto-Loader & Streaming Ingestion Engine | Databricks, Amazon, Google, Rubrik | Streaming & Data Ingestion |
+| 19 | ✅ | [Design a High-Throughput Real-Time File Auto-Loader & Streaming Ingestion Engine](02-data-platforms-lakehouse-streaming/19-realtime-file-auto-loader-streaming-ingestion-engine.md) | Databricks, Amazon, Google, Rubrik | Streaming & Data Ingestion |
 | 20 | ⏳ | Design a Disaggregated Distributed Shuffle Service for Compute Engines (like Spark) | Databricks, Google, Amazon, Microsoft | Distributed Compute |
 | 21 | ⏳ | Design a Real-Time Change Data Capture (CDC) & Multi-Region Data Sync Pipeline | Databricks, Goldman Sachs, Amazon, Uber | Data Streaming & Replication |
 | 22 | ⏳ | Design a Distributed Machine Learning Feature Store (Online + Offline Serving) | Databricks, Uber, Netflix, Google, Meta | ML/Data Infrastructure |
