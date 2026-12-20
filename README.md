@@ -13,7 +13,7 @@ Every guide is written as a cohesive engineering narrative with compact plain-te
 | **System Design (HLD)** | [`system-design/`](system-design/README.md) | **11 / 105** | End-to-end interview walkthroughs, sizing math, schemas, APIs, trade-off matrices, failure modes, curveballs & 30s cheat sheets |
 | **Low-Level Design (LLD)** | [`lld/`](lld/README.md) | Coming Soon | Class diagrams, design patterns, thread-safe concurrency primitives & clean code skeletons |
 | **DSA & LeetCode** | [`dsa-leetcode/`](dsa-leetcode/README.md) | Coming Soon | Pattern playbooks, complexity breakdowns & clean reference solutions |
-| **Reading Docs & Notes** | [`reading-docs/`](reading-docs/README.md) | Coming Soon | Distributed systems papers, engineering blog teardowns & book notes |
+| **Reading Docs & Notes** | [`reading-docs/`](reading-docs/README.md) | **1 Doc** | Distributed systems deep dives, data engineering masterclasses, architecture teardowns & book notes |
 
 ---
 
