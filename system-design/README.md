@@ -55,8 +55,8 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 20 | ✅ | [Design a Disaggregated Distributed Shuffle Service for Compute Engines (like Spark)](02-data-platforms-lakehouse-streaming/20-disaggregated-distributed-shuffle-service-spark.md) | Databricks, Google, Amazon, Microsoft | Distributed Compute |
 | 21 | ✅ | [Design a Real-Time Change Data Capture (CDC) & Multi-Region Data Sync Pipeline](02-data-platforms-lakehouse-streaming/21-realtime-cdc-multi-region-data-sync-pipeline.md) | Databricks, Goldman Sachs, Amazon, Uber | Data Streaming & Replication |
 | 22 | ✅ | [Design a Distributed Machine Learning Feature Store (Online + Offline Serving)](02-data-platforms-lakehouse-streaming/22-distributed-ml-feature-store-online-offline.md) | Databricks, Uber, Netflix, Google, Meta | ML/Data Infrastructure |
-| 23 | ⏳ | Design a Real-Time Ad Click Aggregation & Deduplication Analytics Pipeline | Google, Meta, Amazon, Apple | Stream Analytics & AdTech |
-| 24 | ⏳ | Design a Real-Time Top-K Trending Items / Sales / Gaming Leaderboard System | Microsoft, Google, Amazon, Walmart, Meta | Real-Time Stream Analytics |
+| 23 | ✅ | [Design a Real-Time Ad Click Aggregation & Deduplication Analytics Pipeline](02-data-platforms-lakehouse-streaming/23-realtime-ad-click-aggregation-deduplication-pipeline.md) | Google, Meta, Amazon, Apple | Stream Analytics & AdTech |
+| 24 | ✅ | [Design a Real-Time Top-K Trending Items / Sales / Gaming Leaderboard System](02-data-platforms-lakehouse-streaming/24-realtime-top-k-trending-leaderboard-system.md) | Microsoft, Google, Amazon, Walmart, Meta | Real-Time Stream Analytics |
 | 25 | ✅ | [Design a Scalable Log Tailing, Telemetry & Distributed Monitoring System (like Datadog)](02-data-platforms-lakehouse-streaming/25-scalable-log-tailing-telemetry-monitoring-datadog.md) | Rubrik, Google, Microsoft, Amazon, Databricks | Observability & Telemetry |
 | 26 | ✅ | [Design a Real-Time Priority-Based Event Processing & Financial Dashboard System](02-data-platforms-lakehouse-streaming/26-realtime-priority-event-processing-financial-dashboard.md) | Goldman Sachs, JPMorgan Chase, Databricks | Event-Driven Analytics |
 
@@ -66,10 +66,10 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
-| 27 | ⏳ | Design a Terabyte-Scale Fault-Tolerant Distributed File Transfer Tool (Checkpointing & Resume) | Rubrik, Databricks, Google, Amazon | Data Infrastructure & Backup |
-| 28 | ⏳ | Design an Immutable Enterprise Backup, Chunk-Based Deduplication & Rapid Restore System | Rubrik, Amazon, Microsoft, Databricks | Data Security & Backup |
+| 27 | ✅ | [Design a Terabyte-Scale Fault-Tolerant Distributed File Transfer Tool (Checkpointing & Resume)](03-backup-security-storage-infra/27-terabyte-scale-fault-tolerant-file-transfer-tool.md) | Rubrik, Databricks, Google, Amazon | Data Infrastructure & Backup |
+| 28 | ✅ | [Design an Immutable Enterprise Backup, Chunk-Based Deduplication & Rapid Restore System](03-backup-security-storage-infra/28-immutable-enterprise-backup-deduplication-rapid-restore.md) | Rubrik, Amazon, Microsoft, Databricks | Data Security & Backup |
 | 29 | ✅ | [Design a Distributed File Integrity & Malware Tamper Detection System (Merkle Trees)](03-backup-security-storage-infra/29-distributed-file-integrity-malware-tamper-detection-merkle.md) | Microsoft, Rubrik, Google, Apple | Cloud Security & Storage |
-| 30 | ⏳ | Design a Distributed Task & Worker Cluster Rebalancer (Preventing Hot-Spotting) | Rubrik, Databricks, Google, Amazon | Cluster Orchestration |
+| 30 | ✅ | [Design a Distributed Task & Worker Cluster Rebalancer (Preventing Hot-Spotting)](03-backup-security-storage-infra/30-distributed-task-worker-cluster-rebalancer.md) | Rubrik, Databricks, Google, Amazon | Cluster Orchestration |
 | 31 | ⏳ | Design a Cloud Object Storage Service (like AWS S3) | Amazon, Google, Microsoft, Databricks, Rubrik | Cloud Storage Infrastructure |
 | 32 | ⏳ | Design a Content Delivery Network (CDN) from Scratch | Amazon, Netflix, Apple, Google, Adobe | Edge & Network Infrastructure |
 | 33 | ⏳ | Design a Global Multi-Region Low-Latency Data Synchronization & Active-Active System | Goldman Sachs, Apple, Google, Amazon, Microsoft | Global Distributed Systems |
