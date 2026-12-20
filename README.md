@@ -26,17 +26,17 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
-| 01 | ⏳ | Design a Global Payment Network & Card Authorization System (like Visa) | JPMorgan Chase, Goldman Sachs, Apple, Stripe, Amazon | FinTech & Core Payments |
+| 01 | ✅ | [Design a Global Payment Network & Card Authorization System (like Visa)](01-fintech-banking-trading-payments/01-global-payment-network-card-authorization.md) | JPMorgan Chase, Goldman Sachs, Apple, Stripe, Amazon | FinTech & Core Payments |
 | 02 | ✅ | [Design an Idempotent Payment Processing Gateway (Handling Retries & Timeouts)](01-fintech-banking-trading-payments/02-idempotent-payment-processing-gateway.md) | JPMorgan Chase, Goldman Sachs, Stripe, Amazon, Intuit | FinTech & Core Payments |
 | 03 | ✅ | [Design a Recurring Billing & Subscription Management System](01-fintech-banking-trading-payments/03-recurring-billing-subscription-management.md) | Amazon, Intuit, Adobe, Salesforce, Microsoft | FinTech & Enterprise SaaS |
-| 04 | ⏳ | Design a Distributed Double-Entry Financial Ledger & Account Balance Service | JPMorgan Chase, Goldman Sachs, Stripe, Intuit, Microsoft | Core Banking & FinTech |
+| 04 | ✅ | [Design a Distributed Double-Entry Financial Ledger & Account Balance Service](01-fintech-banking-trading-payments/04-distributed-double-entry-financial-ledger.md) | JPMorgan Chase, Goldman Sachs, Stripe, Intuit, Microsoft | Core Banking & FinTech |
 | 05 | ✅ | [Design a Real-Time Foreign Exchange (FX) Pricing, Rate-Lock & Conversion Engine](01-fintech-banking-trading-payments/05-realtime-fx-pricing-rate-lock-conversion-engine.md) | Goldman Sachs, JPMorgan Chase, Stripe | Investment Banking & FX |
-| 06 | ⏳ | Design a Low-Latency Stock/FX Order Matching Engine & Order Book | Goldman Sachs, JPMorgan Chase | Capital Markets & Trading |
+| 06 | ✅ | [Design a Low-Latency Stock/FX Order Matching Engine & Order Book](01-fintech-banking-trading-payments/06-low-latency-order-matching-engine-order-book.md) | Goldman Sachs, JPMorgan Chase | Capital Markets & Trading |
 | 07 | ⏳ | Design a High-Throughput Real-Time Market Data Ingestion & Distribution Pipeline | Goldman Sachs, JPMorgan Chase | Capital Markets & Trading |
 | 08 | ✅ | [Design an Automated Trade Reconciliation Pipeline (Internal Books vs. Exchanges)](01-fintech-banking-trading-payments/08-automated-trade-reconciliation-pipeline.md) | Goldman Sachs, JPMorgan Chase | Capital Markets & Banking |
-| 09 | ⏳ | Design a Real-Time Payment Fraud Detection & Risk Scoring Pipeline (like Apple Pay) | Apple, JPMorgan Chase, Goldman Sachs, Stripe, Amazon | FinTech Security & Risk |
-| 10 | ⏳ | Design a Payment System Working Under Offline / Intermittent Connectivity | Apple, Walmart, Amazon | Edge FinTech & Payments |
-| 11 | ⏳ | Design a Cross-Border Payment & Settlement Architecture (ISO 20022 / SWIFT) | JPMorgan Chase, Goldman Sachs, Stripe | Global Banking Rails |
+| 09 | ✅ | [Design a Real-Time Payment Fraud Detection & Risk Scoring Pipeline (like Apple Pay)](01-fintech-banking-trading-payments/09-realtime-payment-fraud-detection-risk-scoring.md) | Apple, JPMorgan Chase, Goldman Sachs, Stripe, Amazon | FinTech Security & Risk |
+| 10 | ✅ | [Design a Payment System Working Under Offline / Intermittent Connectivity](01-fintech-banking-trading-payments/10-offline-intermittent-payment-system.md) | Apple, Walmart, Amazon | Edge FinTech & Payments |
+| 11 | ✅ | [Design a Cross-Border Payment & Settlement Architecture (ISO 20022 / SWIFT)](01-fintech-banking-trading-payments/11-cross-border-payment-settlement-iso20022-swift.md) | JPMorgan Chase, Goldman Sachs, Stripe | Global Banking Rails |
 | 12 | ⏳ | Design a Unified Payments Interface (UPI) / Real-Time P2P Transfer System | Microsoft, JPMorgan Chase, Amazon, Google | Real-Time Payments |
 | 13 | ⏳ | Design a Merchant Payout & Batch Disbursement System | Stripe, Intuit, Amazon, JPMorgan Chase | FinTech & Payments |
 | 14 | ⏳ | Design a High-Scale Tax Filing & Financial Transaction Pipeline (Peak Deadline Traffic) | Intuit, JPMorgan Chase | FinTech & Tax/Accounting |
