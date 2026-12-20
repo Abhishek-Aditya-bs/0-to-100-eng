@@ -1,0 +1,196 @@
+# System Design Questions — Interview Study Guides
+
+Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guides optimized for both desktop and mobile GitHub reading, complete with compact ASCII diagrams (`<= 78` chars wide), data models, API contracts, architectural deep dives, trade-off matrices, failure modes, curveball Q&As, and 30-second quick-recall cheat sheets.
+
+## Company Focus Quick-Index
+
+| Company | Primary Focus Areas |
+| :--- | :--- |
+| **Goldman Sachs** | Ultra-low-latency trading, FX pricing, event streams, multi-region sync, concurrency LLD |
+| **JPMorgan Chase** | Idempotent payments, double-entry ledgers, auditability, enterprise docs, resiliency |
+| **Apple** | Offline-first sync, privacy/E2EE, device constraints, Apple Pay fraud, media & messaging |
+| **Intuit** | High-concurrency fintech/tax spikes, RBAC/schema scaling, notifications, AI/RAG guardrails |
+| **Salesforce** | Multi-tenancy & noisy neighbors, metadata-driven engines, job schedulers, event buses |
+| **Walmart** | Real-time omnichannel inventory, flash-sale checkout, order routing, SKU search, CQRS |
+| **Adobe** | Real-time collaboration (OT/CRDT), large binary DAM pipelines, GenAI rendering, streaming |
+| **Rubrik** | TB-scale file transfer, immutable backup/dedup, telemetry pipelines, heavy OS concurrency |
+| **Databricks** | Lakehouse/ACID on S3, metadata governance catalogs, streaming ingestion, shuffle/compute |
+| **Amazon** | Subscriptions/billing, logistics/lockers, e-commerce scale, AWS primitives (S3/SQS/CDN) |
+| **Microsoft** | Enterprise licensing, Teams/chat, tamper detection, Top-K analytics, Copilot RAG, schedulers |
+| **Google** | Web-scale search/indexing, Docs/Drive/Maps/YouTube, monitoring, ML batch & multimodal AI |
+| **Meta / Uber / Netflix / Stripe** | Social feeds, geospatial dispatch, video transcoding, webhooks, ledgers & payouts |
+
+---
+
+## 1. FinTech, Banking, Trading & Payments
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 01 | ✅ | [Design a Global Payment Network & Card Authorization System (like Visa)](01-fintech-banking-trading-payments/01-global-payment-network-card-authorization.md) | JPMorgan Chase, Goldman Sachs, Apple, Stripe, Amazon | FinTech & Core Payments |
+| 02 | ✅ | [Design an Idempotent Payment Processing Gateway (Handling Retries & Timeouts)](01-fintech-banking-trading-payments/02-idempotent-payment-processing-gateway.md) | JPMorgan Chase, Goldman Sachs, Stripe, Amazon, Intuit | FinTech & Core Payments |
+| 03 | ✅ | [Design a Recurring Billing & Subscription Management System](01-fintech-banking-trading-payments/03-recurring-billing-subscription-management.md) | Amazon, Intuit, Adobe, Salesforce, Microsoft | FinTech & Enterprise SaaS |
+| 04 | ✅ | [Design a Distributed Double-Entry Financial Ledger & Account Balance Service](01-fintech-banking-trading-payments/04-distributed-double-entry-financial-ledger.md) | JPMorgan Chase, Goldman Sachs, Stripe, Intuit, Microsoft | Core Banking & FinTech |
+| 05 | ✅ | [Design a Real-Time Foreign Exchange (FX) Pricing, Rate-Lock & Conversion Engine](01-fintech-banking-trading-payments/05-realtime-fx-pricing-rate-lock-conversion-engine.md) | Goldman Sachs, JPMorgan Chase, Stripe | Investment Banking & FX |
+| 06 | ✅ | [Design a Low-Latency Stock/FX Order Matching Engine & Order Book](01-fintech-banking-trading-payments/06-low-latency-order-matching-engine-order-book.md) | Goldman Sachs, JPMorgan Chase | Capital Markets & Trading |
+| 07 | ✅ | [Design a High-Throughput Real-Time Market Data Ingestion & Distribution Pipeline](01-fintech-banking-trading-payments/07-realtime-market-data-ingestion-distribution-pipeline.md) | Goldman Sachs, JPMorgan Chase | Capital Markets & Trading |
+| 08 | ✅ | [Design an Automated Trade Reconciliation Pipeline (Internal Books vs. Exchanges)](01-fintech-banking-trading-payments/08-automated-trade-reconciliation-pipeline.md) | Goldman Sachs, JPMorgan Chase | Capital Markets & Banking |
+| 09 | ✅ | [Design a Real-Time Payment Fraud Detection & Risk Scoring Pipeline (like Apple Pay)](01-fintech-banking-trading-payments/09-realtime-payment-fraud-detection-risk-scoring.md) | Apple, JPMorgan Chase, Goldman Sachs, Stripe, Amazon | FinTech Security & Risk |
+| 10 | ✅ | [Design a Payment System Working Under Offline / Intermittent Connectivity](01-fintech-banking-trading-payments/10-offline-intermittent-payment-system.md) | Apple, Walmart, Amazon | Edge FinTech & Payments |
+| 11 | ✅ | [Design a Cross-Border Payment & Settlement Architecture (ISO 20022 / SWIFT)](01-fintech-banking-trading-payments/11-cross-border-payment-settlement-iso20022-swift.md) | JPMorgan Chase, Goldman Sachs, Stripe | Global Banking Rails |
+| 12 | ⏳ | Design a Unified Payments Interface (UPI) / Real-Time P2P Transfer System | Microsoft, JPMorgan Chase, Amazon, Google | Real-Time Payments |
+| 13 | ⏳ | Design a Merchant Payout & Batch Disbursement System | Stripe, Intuit, Amazon, JPMorgan Chase | FinTech & Payments |
+| 14 | ⏳ | Design a High-Scale Tax Filing & Financial Transaction Pipeline (Peak Deadline Traffic) | Intuit, JPMorgan Chase | FinTech & Tax/Accounting |
+| 15 | ⏳ | Design an Immutable Financial Audit Trail & Regulatory Record Retention System | JPMorgan Chase, Goldman Sachs, Intuit, Salesforce | Banking Compliance & Audit |
+| 16 | ⏳ | Design a Fleet Insurance / Bulk Enterprise Policy Onboarding Platform | JPMorgan Chase, Salesforce | Enterprise FinTech & Insurance |
+
+---
+
+## 2. Data Platforms, Lakehouse, Streaming & Big Data Infrastructure
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 17 | ⏳ | Design a Distributed ACID Transactional Storage Layer on Object Storage (like Delta Lake) | Databricks, Amazon, Microsoft, Google | Data Lakehouse & Storage |
+| 18 | ⏳ | Design a Global Data Metadata & Fine-Grained Governance Catalog (like Unity Catalog) | Databricks, Salesforce, Microsoft, Google | Data Platform & Governance |
+| 19 | ⏳ | Design a High-Throughput Real-Time File Auto-Loader & Streaming Ingestion Engine | Databricks, Amazon, Google, Rubrik | Streaming & Data Ingestion |
+| 20 | ⏳ | Design a Disaggregated Distributed Shuffle Service for Compute Engines (like Spark) | Databricks, Google, Amazon, Microsoft | Distributed Compute |
+| 21 | ⏳ | Design a Real-Time Change Data Capture (CDC) & Multi-Region Data Sync Pipeline | Databricks, Goldman Sachs, Amazon, Uber | Data Streaming & Replication |
+| 22 | ⏳ | Design a Distributed Machine Learning Feature Store (Online + Offline Serving) | Databricks, Uber, Netflix, Google, Meta | ML/Data Infrastructure |
+| 23 | ⏳ | Design a Real-Time Ad Click Aggregation & Deduplication Analytics Pipeline | Google, Meta, Amazon, Apple | Stream Analytics & AdTech |
+| 24 | ⏳ | Design a Real-Time Top-K Trending Items / Sales / Gaming Leaderboard System | Microsoft, Google, Amazon, Walmart, Meta | Real-Time Stream Analytics |
+| 25 | ⏳ | Design a Scalable Log Tailing, Telemetry & Distributed Monitoring System (like Datadog) | Rubrik, Google, Microsoft, Amazon, Databricks | Observability & Telemetry |
+| 26 | ⏳ | Design a Real-Time Priority-Based Event Processing & Financial Dashboard System | Goldman Sachs, JPMorgan Chase, Databricks | Event-Driven Analytics |
+
+---
+
+## 3. Backup, Security, Storage & Core Infrastructure
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 27 | ⏳ | Design a Terabyte-Scale Fault-Tolerant Distributed File Transfer Tool (Checkpointing & Resume) | Rubrik, Databricks, Google, Amazon | Data Infrastructure & Backup |
+| 28 | ⏳ | Design an Immutable Enterprise Backup, Chunk-Based Deduplication & Rapid Restore System | Rubrik, Amazon, Microsoft, Databricks | Data Security & Backup |
+| 29 | ⏳ | Design a Distributed File Integrity & Malware Tamper Detection System (Merkle Trees) | Microsoft, Rubrik, Google, Apple | Cloud Security & Storage |
+| 30 | ⏳ | Design a Distributed Task & Worker Cluster Rebalancer (Preventing Hot-Spotting) | Rubrik, Databricks, Google, Amazon | Cluster Orchestration |
+| 31 | ⏳ | Design a Cloud Object Storage Service (like AWS S3) | Amazon, Google, Microsoft, Databricks, Rubrik | Cloud Storage Infrastructure |
+| 32 | ⏳ | Design a Content Delivery Network (CDN) from Scratch | Amazon, Netflix, Apple, Google, Adobe | Edge & Network Infrastructure |
+| 33 | ⏳ | Design a Global Multi-Region Low-Latency Data Synchronization & Active-Active System | Goldman Sachs, Apple, Google, Amazon, Microsoft | Global Distributed Systems |
+| 34 | ⏳ | Design a Zero-Downtime Legacy-to-Cloud Cache or Database Migration Architecture | Salesforce, Intuit, JPMorgan Chase, Amazon | Cloud Modernization & Infra |
+| 35 | ⏳ | Design a Network / Distributed File System (like GFS / HDFS) | Google, Salesforce, Rubrik, Databricks, Microsoft | Distributed Storage |
+
+---
+
+## 4. Multi-Tenant SaaS, Enterprise Platforms & Cloud Workflows
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 36 | ⏳ | Design a Multi-Tenant CRM Database & Query Routing Engine (Noisy-Neighbor Isolation) | Salesforce, Microsoft, Intuit, Adobe | Multi-Tenant Cloud SaaS |
+| 37 | ⏳ | Design a Global Metadata-Driven Application & Dynamic Configuration Service | Salesforce, Intuit, Microsoft, Google | Multi-Tenant Platform |
+| 38 | ⏳ | Design a Multi-Tenant Resource Quota & Governor Limits Enforcement Service | Salesforce, Amazon, Microsoft, Google | Cloud SaaS Governance |
+| 39 | ⏳ | Design a Global Data & Record De-Duplication Service for Massive Ingestion Streams | Salesforce, Rubrik, Databricks, Amazon | Enterprise Data Platform |
+| 40 | ⏳ | Design an Enterprise Software Ordering & Volume Licensing Provisioning Service | Microsoft, Adobe, Salesforce | Enterprise SaaS Commerce |
+| 41 | ⏳ | Design a High-Throughput Event Bus & Reliable Webhook Delivery System (like Platform Events) | Salesforce, Stripe, Amazon, Intuit | Event-Driven Integrations |
+| 42 | ⏳ | Design an Automated Cross-Organization Chained Workflow / Task Orchestration Engine | Intuit, Salesforce, Amazon, Microsoft | Enterprise Workflow Automation |
+| 43 | ⏳ | Design an Enterprise Secure Document Management & Search Platform (Upload, Scan, Index) | JPMorgan Chase, Adobe, Microsoft, Google | Enterprise Content Storage |
+| 44 | ⏳ | Design a Fine-Grained Role-Based Access Control (RBAC) & Permission Evaluation System | Intuit, Meta, Salesforce, Databricks, Google | Identity & Access Security |
+
+---
+
+## 5. E-Commerce, Retail, Inventory & Logistics
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 45 | ⏳ | Design a Global Real-Time Omnichannel Inventory Management System (Stores + Warehouses) | Walmart, Amazon, Apple | Retail & Supply Chain |
+| 46 | ⏳ | Design an E-Commerce Flash Sale & High-Concurrency Checkout System (Black Friday Scale) | Walmart, Amazon, Intuit, Microsoft | High-Concurrency E-Commerce |
+| 47 | ⏳ | Design an Omnichannel Order Fulfillment & Dynamic Routing System (Pickup vs. Ship) | Walmart, Amazon | Retail Logistics & Fulfillment |
+| 48 | ⏳ | Design a Large-Scale E-Commerce Product Catalog, Search & Ranking System | Walmart, Amazon, Google, Apple | E-Commerce Search & Discovery |
+| 49 | ⏳ | Design a Real-Time Dynamic Pricing Engine (Demand, Inventory & Competitor Signals) | Walmart, Amazon, Uber | Retail & Marketplace Pricing |
+| 50 | ⏳ | Design an E-Commerce Past Order History & Search Service (CQRS Architecture) | Walmart, Amazon | E-Commerce Data Access |
+| 51 | ⏳ | Design an Amazon Locker Allocation, Drop-Off & Pickup Management System | Amazon, Walmart | Physical-Digital Logistics |
+| 52 | ⏳ | Design a Real-Time Package Delivery Tracking & Proof-of-Delivery Workflow | Amazon, Walmart, Uber | Supply Chain & Tracking |
+| 53 | ⏳ | Design a High-Concurrency Event/Movie Ticket Booking System (like Ticketmaster / BookMyShow) | Apple, Salesforce, Walmart, Adobe, Amazon | Concurrency & Reservations |
+| 54 | ⏳ | Design a High-Concurrency Limited-Inventory Voucher / "First N Users Free" Allocation System | Intuit, Walmart, Amazon, Goldman Sachs | Concurrency & Locking |
+
+---
+
+## 6. Real-Time Collaboration, Creative Assets & Media Streaming
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 55 | ⏳ | Design a Real-Time Collaborative Document or Vector Editor (like Google Docs / Figma / Adobe Express) | Adobe, Google, Microsoft, Amazon | Real-Time Collaboration (OT/CRDT) |
+| 56 | ⏳ | Design a Cloud Storage & Multi-Device Sync Engine with Conflict Resolution (like iCloud / Google Drive) | Apple, Google, Adobe, Microsoft, Amazon | Cloud Storage & Device Sync |
+| 57 | ⏳ | Design a Large-Scale Digital Asset Management (DAM) & Media Preview Pipeline (Creative Cloud) | Adobe, Apple, Meta, Google | Rich Media & Binary Pipelines |
+| 58 | ⏳ | Design a Global Video Streaming Platform (like YouTube / Netflix / Prime Video) | Google, Netflix, Amazon, Apple, Meta | Media Streaming & CDN |
+| 59 | ⏳ | Design a Distributed Asynchronous Video Transcoding & Rendering Pipeline | Netflix, Adobe, Google, Amazon, Meta | Media Compute Pipelines |
+| 60 | ⏳ | Design a Music & Podcast Streaming Infrastructure with Offline Downloads (like Apple Music / Spotify) | Apple, Amazon, Google | Audio Streaming & Edge Caching |
+| 61 | ⏳ | Design a Multi-Tier Licensed Live Webinar & Interactive Streaming Platform (like Twitch / Zoom) | Adobe, Amazon, Microsoft, Apple | Live Streaming & Licensing |
+| 62 | ⏳ | Design a Photo & Short-Video Sharing Platform (like Instagram / Reels) | Meta, Intuit, Google, Apple | Consumer Media & Social |
+
+---
+
+## 7. Messaging, Social Feeds, Search & Geospatial Systems
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 63 | ⏳ | Design a Real-Time Distributed Chat & Messaging System (like WhatsApp / iMessage / Teams) | Apple, Microsoft, Meta, Google, Amazon | Real-Time Messaging |
+| 64 | ⏳ | Design a Social Media News Feed & Timeline Generation System (like X / Twitter / Facebook) | Meta, Goldman Sachs, Google, Amazon | Social Graph & Fan-Out |
+| 65 | ⏳ | Design a Real-Time News Aggregation & Personalization Feed (like Google News) | Google, Apple, Meta | Content Aggregation & Feeds |
+| 66 | ⏳ | Design a Web-Scale Search Engine (Distributed Web Crawler, Inverted Index & Ranking) | Google, Microsoft, Amazon | Search Infrastructure |
+| 67 | ⏳ | Design a Global Low-Latency Typeahead / Search Autocomplete Service | Google, Adobe, Amazon, Walmart, Microsoft | Search & Edge Caching |
+| 68 | ⏳ | Design a Ride-Sharing Dispatch & Real-Time Location Tracking Service (like Uber) | Uber, Google, Amazon, Meta | Geospatial & Real-Time Matching |
+| 69 | ⏳ | Design a Multi-Party Food Delivery Marketplace & ETA Prediction System (like UberEats) | Uber, Amazon, Salesforce, Walmart | Logistics & Matching |
+| 70 | ⏳ | Design a Global Navigation, Maps & Real-Time Traffic Routing Service (like Google / Apple Maps) | Google, Apple, Uber | Geospatial & Graph Routing |
+| 71 | ⏳ | Design a Proximity & Location-Based Discovery Service (like Yelp / Tinder / Find My) | Apple, Salesforce, Uber, Google | Geospatial Indexing |
+| 72 | ⏳ | Design a Real-Time Surge Pricing Engine Using Sliding Window Streams | Uber, Walmart, Amazon | Streaming & Pricing |
+| 73 | ⏳ | Design a Distributed Social Graph & Degree-of-Separation Traversal Service (like LinkedIn) | Microsoft, Rubrik, Meta, Google | Graph Systems |
+
+---
+
+## 8. Core Distributed Systems Building Blocks
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 74 | ⏳ | Design a Distributed Rate Limiter & API Gateway (with Priority/VIP Tiers & Multi-Region Sync) | Apple, Intuit, Adobe, Salesforce, Google, Amazon, Netflix | Core Infrastructure |
+| 75 | ⏳ | Design a Distributed Task / Delayed Job / Cron Scheduler (At-Least-Once & Exactly-Once) | Salesforce, Microsoft, Rubrik, Google, Amazon | Distributed Orchestration |
+| 76 | ⏳ | Design a Distributed Message Queue / Pub-Sub Broker (like Apache Kafka / AWS SQS) | Rubrik, Amazon, Salesforce, Goldman Sachs, Microsoft, Google | Messaging Infrastructure |
+| 77 | ⏳ | Design a Multi-Channel Distributed Notification & Alerting System (Push/SMS/Email/APNs) | Walmart, Intuit, Salesforce, Apple, Amazon, JPMorgan Chase | Notification Platform |
+| 78 | ⏳ | Design a Distributed Key-Value Store (like DynamoDB / Cassandra) | Amazon, Apple, Google, Databricks, Microsoft | Distributed Databases |
+| 79 | ⏳ | Design a Distributed In-Memory Caching Layer (like Redis / Memcached) | Apple, Goldman Sachs, Netflix, Salesforce, Amazon, Google | Caching Infrastructure |
+| 80 | ⏳ | Design a Globally Distributed Strongly Consistent Database (like Google Spanner) | Google, Microsoft, Amazon, Goldman Sachs | Distributed Databases |
+| 81 | ⏳ | Design a Distributed Unique ID Generator (like Snowflake IDs) | Goldman Sachs, JPMorgan Chase, Amazon, Google, Meta | Distributed Primitives |
+| 82 | ⏳ | Design a Distributed Lock Manager & Coordination Service (like ZooKeeper / etcd) | Rubrik, Databricks, Google, Amazon, Salesforce | Distributed Consensus |
+| 83 | ⏳ | Design a Scalable URL Shortener / Pastebin Service | Intuit, Amazon, Google, Microsoft, Adobe | Classic Web Scale |
+
+---
+
+## 9. Modern AI, LLM, RAG & Agentic Systems (2025–2026)
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 84 | ⏳ | Design a Production ChatGPT / Enterprise LLM Q&A Platform (Streaming, Context & Rate Limits) | Google, Microsoft, Amazon, Meta, Apple | GenAI & LLM Serving |
+| 85 | ⏳ | Design a Permission-Aware Enterprise RAG Knowledge Search System (Hybrid Vector + BM25) | Microsoft, Meta, Google, Salesforce, Databricks | Enterprise RAG & Search |
+| 86 | ⏳ | Design an AI-Powered Financial Advisory & Classification API (Privacy, Hallucination Guardrails) | Intuit, JPMorgan Chase, Goldman Sachs | FinTech AI & Guardrails |
+| 87 | ⏳ | Design an Autonomous Agentic Customer Support & Refunds Orchestration System | Amazon, Salesforce, Intuit, Microsoft | Agentic AI & Workflows |
+| 88 | ⏳ | Design a Hybrid On-Device + Cloud Voice/AI Assistant (like Siri / Apple Intelligence) | Apple, Google, Amazon | Edge-Cloud Privacy AI |
+| 89 | ⏳ | Design a Real-Time Multimodal Voice, Video & Screen-Context AI Assistant | Google, Microsoft, Meta, Apple | Multimodal AI Systems |
+| 90 | ⏳ | Design a Generative AI Image/Media Rendering & Caching Pipeline (like Adobe Firefly) | Adobe, Meta, Google, Apple | GenAI Media Infrastructure |
+| 91 | ⏳ | Design an LLM Inference Serving & Continuous Batching System (TTFT, KV Cache & Model Router) | Google, Meta, Amazon, Microsoft, Databricks | AI Inference Infrastructure |
+| 92 | ⏳ | Design a Large-Scale Offline Batch ML Inference Pipeline with Progress-Aware Retries | Google, Databricks, Amazon, Meta | ML Batch Infrastructure |
+| 93 | ⏳ | Design a Multi-Tenant Enterprise Copilot for Long-Document Analysis & Grounded Citations | Microsoft, Adobe, Salesforce, Intuit | Enterprise GenAI |
+| 94 | ⏳ | Design a Personalized Recommendation Engine (Candidate Generation, Ranking & Serving) | Amazon, Netflix, Google, Meta, Walmart | ML Recommendations |
+| 95 | ⏳ | Design an AI Content Moderation & Multi-Modal Document Classification Pipeline | Meta, Google, Amazon, Adobe, Intuit | Trust, Safety & AI Pipelines |
+
+---
+
+## 10. High-Frequency Low-Level Design (LLD) & Concurrency Systems
+
+| # | Status | Problem Statement | Companies | Category |
+| :---: | :---: | :--- | :--- | :--- |
+| 96 | ⏳ | Design a Concurrent Dependency-Graph Job Scheduler (Thread Pools & Topological Execution) | Rubrik, Adobe, Salesforce, Goldman Sachs | Concurrency & LLD |
+| 97 | ⏳ | Design a Thread-Safe In-Memory LRU / LFU Cache with TTL & Eviction Policies | Goldman Sachs, Adobe, Salesforce, Walmart, Apple, Databricks | Concurrency & LLD |
+| 98 | ⏳ | Design a Thread-Safe Bounded Blocking Queue & Custom Reader-Writer Lock from Scratch | Rubrik, Goldman Sachs, Salesforce, Adobe | Systems Coding & Concurrency |
+| 99 | ⏳ | Design a Multi-Level Parking Lot / Contiguous Resource Allocation System | Microsoft, Walmart, Adobe, Amazon, Rubrik | OOD & Concurrency LLD |
+| 100 | ⏳ | Design a Shopping Cart, Checkout & Inventory Locking Engine (Optimistic vs. Pessimistic) | Microsoft, Walmart, Amazon, Adobe | E-Commerce LLD |
+| 101 | ⏳ | Design an Extensible Multi-Provider Notification Service Framework (Fallback & Retries) | Walmart, Salesforce, JPMorgan Chase | Design Patterns & LLD |
+| 102 | ⏳ | Design a Splitwise / Multi-Tenant Expense Sharing & Settlement Service | Adobe, Amazon, Intuit, JPMorgan Chase | FinTech OOD & LLD |
+| 103 | ⏳ | Design a Concurrent Elevator Control System | Apple, Amazon, Microsoft, Goldman Sachs | State Machine & LLD |
+| 104 | ⏳ | Design a Sliding-Window Rate Limiter / Log Metrics Aggregator Data Structure | Goldman Sachs, Databricks, Rubrik, Apple | Systems Coding & LLD |
+| 105 | ⏳ | Design a Delivery Partner Matching & Order State Machine Service | JPMorgan Chase, Salesforce, Amazon, Uber | Backend OOD & LLD |
