@@ -70,7 +70,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 28 | ✅ | [Design an Immutable Enterprise Backup, Chunk-Based Deduplication & Rapid Restore System](03-backup-security-storage-infra/28-immutable-enterprise-backup-deduplication-rapid-restore.md) | Rubrik, Amazon, Microsoft, Databricks | Data Security & Backup |
 | 29 | ✅ | [Design a Distributed File Integrity & Malware Tamper Detection System (Merkle Trees)](03-backup-security-storage-infra/29-distributed-file-integrity-malware-tamper-detection-merkle.md) | Microsoft, Rubrik, Google, Apple | Cloud Security & Storage |
 | 30 | ✅ | [Design a Distributed Task & Worker Cluster Rebalancer (Preventing Hot-Spotting)](03-backup-security-storage-infra/30-distributed-task-worker-cluster-rebalancer.md) | Rubrik, Databricks, Google, Amazon | Cluster Orchestration |
-| 31 | ⏳ | Design a Cloud Object Storage Service (like AWS S3) | Amazon, Google, Microsoft, Databricks, Rubrik | Cloud Storage Infrastructure |
+| 31 | ✅ | [Design a Cloud Object Storage Service (like AWS S3)](03-backup-security-storage-infra/31-cloud-object-storage-service-aws-s3.md) | Amazon, Google, Microsoft, Databricks, Rubrik | Cloud Storage Infrastructure |
 | 32 | ⏳ | Design a Content Delivery Network (CDN) from Scratch | Amazon, Netflix, Apple, Google, Adobe | Edge & Network Infrastructure |
 | 33 | ⏳ | Design a Global Multi-Region Low-Latency Data Synchronization & Active-Active System | Goldman Sachs, Apple, Google, Amazon, Microsoft | Global Distributed Systems |
 | 34 | ⏳ | Design a Zero-Downtime Legacy-to-Cloud Cache or Database Migration Architecture | Salesforce, Intuit, JPMorgan Chase, Amazon | Cloud Modernization & Infra |
