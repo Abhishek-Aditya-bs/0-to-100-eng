@@ -33,7 +33,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 05 | ⏳ | Design a Real-Time Foreign Exchange (FX) Pricing, Rate-Lock & Conversion Engine | Goldman Sachs, JPMorgan Chase, Stripe | Investment Banking & FX |
 | 06 | ⏳ | Design a Low-Latency Stock/FX Order Matching Engine & Order Book | Goldman Sachs, JPMorgan Chase | Capital Markets & Trading |
 | 07 | ⏳ | Design a High-Throughput Real-Time Market Data Ingestion & Distribution Pipeline | Goldman Sachs, JPMorgan Chase | Capital Markets & Trading |
-| 08 | ⏳ | Design an Automated Trade Reconciliation Pipeline (Internal Books vs. Exchanges) | Goldman Sachs, JPMorgan Chase | Capital Markets & Banking |
+| 08 | ✅ | [Design an Automated Trade Reconciliation Pipeline (Internal Books vs. Exchanges)](01-fintech-banking-trading-payments/08-automated-trade-reconciliation-pipeline.md) | Goldman Sachs, JPMorgan Chase | Capital Markets & Banking |
 | 09 | ⏳ | Design a Real-Time Payment Fraud Detection & Risk Scoring Pipeline (like Apple Pay) | Apple, JPMorgan Chase, Goldman Sachs, Stripe, Amazon | FinTech Security & Risk |
 | 10 | ⏳ | Design a Payment System Working Under Offline / Intermittent Connectivity | Apple, Walmart, Amazon | Edge FinTech & Payments |
 | 11 | ⏳ | Design a Cross-Border Payment & Settlement Architecture (ISO 20022 / SWIFT) | JPMorgan Chase, Goldman Sachs, Stripe | Global Banking Rails |
