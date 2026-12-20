@@ -50,7 +50,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
 | 17 | ⏳ | Design a Distributed ACID Transactional Storage Layer on Object Storage (like Delta Lake) | Databricks, Amazon, Microsoft, Google | Data Lakehouse & Storage |
-| 18 | ⏳ | Design a Global Data Metadata & Fine-Grained Governance Catalog (like Unity Catalog) | Databricks, Salesforce, Microsoft, Google | Data Platform & Governance |
+| 18 | ✅ | [Design a Global Data Metadata & Fine-Grained Governance Catalog (like Unity Catalog)](02-data-platforms-lakehouse-streaming/18-global-data-metadata-governance-catalog-unity-catalog.md) | Databricks, Salesforce, Microsoft, Google | Data Platform & Governance |
 | 19 | ⏳ | Design a High-Throughput Real-Time File Auto-Loader & Streaming Ingestion Engine | Databricks, Amazon, Google, Rubrik | Streaming & Data Ingestion |
 | 20 | ⏳ | Design a Disaggregated Distributed Shuffle Service for Compute Engines (like Spark) | Databricks, Google, Amazon, Microsoft | Distributed Compute |
 | 21 | ⏳ | Design a Real-Time Change Data Capture (CDC) & Multi-Region Data Sync Pipeline | Databricks, Goldman Sachs, Amazon, Uber | Data Streaming & Replication |
