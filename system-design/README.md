@@ -2,11 +2,11 @@
 
 [← Back to `0-to-100-eng` Hub](../README.md)
 
-> **Progress:** **31 / 105** guides published (`01–16` FinTech ✅ · `17–26` Data Platforms & Streaming ✅ · `27–31` Storage & Security 🚧)
+> **Progress:** **54 / 105** guides published (`01–16` FinTech ✅ · `17–26` Data Platforms ✅ · `27–35` Storage & Security ✅ · `36–44` Multi-Tenant SaaS ✅ · `45–54` E-Commerce & Logistics ✅)
 
 Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guides optimized for both desktop and mobile GitHub reading, complete with compact ASCII diagrams (`<= 78` chars wide), data models, API contracts, architectural deep dives, trade-off matrices, failure modes, curveball Q&As, and 30-second quick-recall cheat sheets.
 
-**Quick Jump:** [1. FinTech (16/16)](#1-fintech-banking-trading--payments) · [2. Data Platforms (10/10)](#2-data-platforms-lakehouse-streaming--big-data-infrastructure) · [3. Storage & Security (5/9)](#3-backup-security-storage--core-infrastructure) · [4. Multi-Tenant SaaS](#4-multi-tenant-saas-enterprise-platforms--cloud-workflows) · [5. E-Commerce](#5-e-commerce-retail-inventory--logistics) · [6. Collab & Media](#6-real-time-collaboration-creative-assets--media-streaming) · [7. Social & Geo](#7-messaging-social-feeds-search--geospatial-systems) · [8. Distributed Blocks](#8-core-distributed-systems-building-blocks) · [9. AI/LLM/RAG](#9-modern-ai-llm-rag--agentic-systems-20252026) · [10. LLD](#10-high-frequency-low-level-design-lld--concurrency-systems)
+**Quick Jump:** [1. FinTech (16/16)](#1-fintech-banking-trading--payments) · [2. Data Platforms (10/10)](#2-data-platforms-lakehouse-streaming--big-data-infrastructure) · [3. Storage & Security (9/9)](#3-backup-security-storage--core-infrastructure) · [4. Multi-Tenant SaaS (9/9)](#4-multi-tenant-saas-enterprise-platforms--cloud-workflows) · [5. E-Commerce (10/10)](#5-e-commerce-retail-inventory--logistics) · [6. Collab & Media](#6-real-time-collaboration-creative-assets--media-streaming) · [7. Social & Geo](#7-messaging-social-feeds-search--geospatial-systems) · [8. Distributed Blocks](#8-core-distributed-systems-building-blocks) · [9. AI/LLM/RAG](#9-modern-ai-llm-rag--agentic-systems-20252026) · [10. LLD](#10-high-frequency-low-level-design-lld--concurrency-systems)
 
 ## Company Focus Quick-Index
 
@@ -106,7 +106,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | :---: | :---: | :--- | :--- | :--- |
 | 45 | ✅ | [Design a Global Real-Time Omnichannel Inventory Management System (Stores + Warehouses)](05-ecommerce-retail-inventory-logistics/45-global-realtime-omnichannel-inventory-management.md) | Walmart, Amazon, Apple | Retail & Supply Chain |
 | 46 | ✅ | [Design an E-Commerce Flash Sale & High-Concurrency Checkout System (Black Friday Scale)](05-ecommerce-retail-inventory-logistics/46-ecommerce-flash-sale-high-concurrency-checkout.md) | Walmart, Amazon, Intuit, Microsoft | High-Concurrency E-Commerce |
-| 47 | ⏳ | Design an Omnichannel Order Fulfillment & Dynamic Routing System (Pickup vs. Ship) | Walmart, Amazon | Retail Logistics & Fulfillment |
+| 47 | ✅ | [Design an Omnichannel Order Fulfillment & Dynamic Routing System (Pickup vs. Ship)](05-ecommerce-retail-inventory-logistics/47-omnichannel-order-fulfillment-dynamic-routing.md) | Walmart, Amazon | Retail Logistics & Fulfillment |
 | 48 | ✅ | [Design a Large-Scale E-Commerce Product Catalog, Search & Ranking System](05-ecommerce-retail-inventory-logistics/48-ecommerce-product-catalog-search-ranking-system.md) | Walmart, Amazon, Google, Apple | E-Commerce Search & Discovery |
 | 49 | ✅ | [Design a Real-Time Dynamic Pricing Engine (Demand, Inventory & Competitor Signals)](05-ecommerce-retail-inventory-logistics/49-realtime-dynamic-pricing-engine.md) | Walmart, Amazon, Uber | Retail & Marketplace Pricing |
 | 50 | ✅ | [Design an E-Commerce Past Order History & Search Service (CQRS Architecture)](05-ecommerce-retail-inventory-logistics/50-ecommerce-past-order-history-search-cqrs.md) | Walmart, Amazon | E-Commerce Data Access |
