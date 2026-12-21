@@ -127,7 +127,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 58 | ⏳ | Design a Global Video Streaming Platform (like YouTube / Netflix / Prime Video) | Google, Netflix, Amazon, Apple, Meta | Media Streaming & CDN |
 | 59 | ⏳ | Design a Distributed Asynchronous Video Transcoding & Rendering Pipeline | Netflix, Adobe, Google, Amazon, Meta | Media Compute Pipelines |
 | 60 | ⏳ | Design a Music & Podcast Streaming Infrastructure with Offline Downloads (like Apple Music / Spotify) | Apple, Amazon, Google | Audio Streaming & Edge Caching |
-| 61 | ⏳ | Design a Multi-Tier Licensed Live Webinar & Interactive Streaming Platform (like Twitch / Zoom) | Adobe, Amazon, Microsoft, Apple | Live Streaming & Licensing |
+| 61 | ✅ | [Design a Multi-Tier Licensed Live Webinar & Interactive Streaming Platform (like Twitch / Zoom)](06-realtime-collaboration-media-streaming/61-multi-tier-licensed-live-webinar-streaming-platform.md) | Adobe, Amazon, Microsoft, Apple | Live Streaming & Licensing |
 | 62 | ⏳ | Design a Photo & Short-Video Sharing Platform (like Instagram / Reels) | Meta, Intuit, Google, Apple | Consumer Media & Social |
 
 ---
