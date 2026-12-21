@@ -137,7 +137,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
 | 63 | ⏳ | Design a Real-Time Distributed Chat & Messaging System (like WhatsApp / iMessage / Teams) | Apple, Microsoft, Meta, Google, Amazon | Real-Time Messaging |
-| 64 | ⏳ | Design a Social Media News Feed & Timeline Generation System (like X / Twitter / Facebook) | Meta, Goldman Sachs, Google, Amazon | Social Graph & Fan-Out |
+| 64 | ✅ | [Design a Social Media News Feed & Timeline Generation System (like X / Twitter / Facebook)](07-messaging-social-search-geospatial/64-social-media-news-feed-timeline-generation.md) | Meta, Goldman Sachs, Google, Amazon | Social Graph & Fan-Out |
 | 65 | ⏳ | Design a Real-Time News Aggregation & Personalization Feed (like Google News) | Google, Apple, Meta | Content Aggregation & Feeds |
 | 66 | ⏳ | Design a Web-Scale Search Engine (Distributed Web Crawler, Inverted Index & Ranking) | Google, Microsoft, Amazon | Search Infrastructure |
 | 67 | ⏳ | Design a Global Low-Latency Typeahead / Search Autocomplete Service | Google, Adobe, Amazon, Walmart, Microsoft | Search & Edge Caching |
