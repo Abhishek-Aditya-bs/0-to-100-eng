@@ -112,8 +112,8 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 50 | ✅ | [Design an E-Commerce Past Order History & Search Service (CQRS Architecture)](05-ecommerce-retail-inventory-logistics/50-ecommerce-past-order-history-search-cqrs.md) | Walmart, Amazon | E-Commerce Data Access |
 | 51 | ✅ | [Design an Amazon Locker Allocation, Drop-Off & Pickup Management System](05-ecommerce-retail-inventory-logistics/51-amazon-locker-allocation-dropoff-pickup-system.md) | Amazon, Walmart | Physical-Digital Logistics |
 | 52 | ✅ | [Design a Real-Time Package Delivery Tracking & Proof-of-Delivery Workflow](05-ecommerce-retail-inventory-logistics/52-realtime-package-delivery-tracking-proof-of-delivery.md) | Amazon, Walmart, Uber | Supply Chain & Tracking |
-| 53 | ⏳ | Design a High-Concurrency Event/Movie Ticket Booking System (like Ticketmaster / BookMyShow) | Apple, Salesforce, Walmart, Adobe, Amazon | Concurrency & Reservations |
-| 54 | ⏳ | Design a High-Concurrency Limited-Inventory Voucher / "First N Users Free" Allocation System | Intuit, Walmart, Amazon, Goldman Sachs | Concurrency & Locking |
+| 53 | ✅ | [Design a High-Concurrency Event/Movie Ticket Booking System (like Ticketmaster / BookMyShow)](05-ecommerce-retail-inventory-logistics/53-high-concurrency-event-movie-ticket-booking-system.md) | Apple, Salesforce, Walmart, Adobe, Amazon | Concurrency & Reservations |
+| 54 | ✅ | [Design a High-Concurrency Limited-Inventory Voucher / "First N Users Free" Allocation System](05-ecommerce-retail-inventory-logistics/54-limited-inventory-voucher-first-n-users-allocation.md) | Intuit, Walmart, Amazon, Goldman Sachs | Concurrency & Locking |
 
 ---
 
