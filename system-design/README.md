@@ -121,12 +121,12 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
-| 55 | ⏳ | Design a Real-Time Collaborative Document or Vector Editor (like Google Docs / Figma / Adobe Express) | Adobe, Google, Microsoft, Amazon | Real-Time Collaboration (OT/CRDT) |
-| 56 | ⏳ | Design a Cloud Storage & Multi-Device Sync Engine with Conflict Resolution (like iCloud / Google Drive) | Apple, Google, Adobe, Microsoft, Amazon | Cloud Storage & Device Sync |
+| 55 | ✅ | [Design a Real-Time Collaborative Document or Vector Editor (like Google Docs / Figma / Adobe Express)](06-realtime-collaboration-media-streaming/55-realtime-collaborative-document-vector-editor.md) | Adobe, Google, Microsoft, Amazon | Real-Time Collaboration (OT/CRDT) |
+| 56 | ✅ | [Design a Cloud Storage & Multi-Device Sync Engine with Conflict Resolution (like iCloud / Google Drive)](06-realtime-collaboration-media-streaming/56-cloud-storage-multi-device-sync-engine.md) | Apple, Google, Adobe, Microsoft, Amazon | Cloud Storage & Device Sync |
 | 57 | ⏳ | Design a Large-Scale Digital Asset Management (DAM) & Media Preview Pipeline (Creative Cloud) | Adobe, Apple, Meta, Google | Rich Media & Binary Pipelines |
-| 58 | ⏳ | Design a Global Video Streaming Platform (like YouTube / Netflix / Prime Video) | Google, Netflix, Amazon, Apple, Meta | Media Streaming & CDN |
+| 58 | ✅ | [Design a Global Video Streaming Platform (like YouTube / Netflix / Prime Video)](06-realtime-collaboration-media-streaming/58-global-video-streaming-platform-youtube-netflix.md) | Google, Netflix, Amazon, Apple, Meta | Media Streaming & CDN |
 | 59 | ✅ | [Design a Distributed Asynchronous Video Transcoding & Rendering Pipeline](06-realtime-collaboration-media-streaming/59-distributed-async-video-transcoding-rendering-pipeline.md) | Netflix, Adobe, Google, Amazon, Meta | Media Compute Pipelines |
-| 60 | ⏳ | Design a Music & Podcast Streaming Infrastructure with Offline Downloads (like Apple Music / Spotify) | Apple, Amazon, Google | Audio Streaming & Edge Caching |
+| 60 | ✅ | [Design a Music & Podcast Streaming Infrastructure with Offline Downloads (like Apple Music / Spotify)](06-realtime-collaboration-media-streaming/60-music-podcast-streaming-offline-downloads.md) | Apple, Amazon, Google | Audio Streaming & Edge Caching |
 | 61 | ✅ | [Design a Multi-Tier Licensed Live Webinar & Interactive Streaming Platform (like Twitch / Zoom)](06-realtime-collaboration-media-streaming/61-multi-tier-licensed-live-webinar-streaming-platform.md) | Adobe, Amazon, Microsoft, Apple | Live Streaming & Licensing |
 | 62 | ✅ | [Design a Photo & Short-Video Sharing Platform (like Instagram / Reels)](06-realtime-collaboration-media-streaming/62-photo-short-video-sharing-platform-instagram-reels.md) | Meta, Intuit, Google, Apple | Consumer Media & Social |
 
@@ -145,7 +145,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 69 | ⏳ | Design a Multi-Party Food Delivery Marketplace & ETA Prediction System (like UberEats) | Uber, Amazon, Salesforce, Walmart | Logistics & Matching |
 | 70 | ⏳ | Design a Global Navigation, Maps & Real-Time Traffic Routing Service (like Google / Apple Maps) | Google, Apple, Uber | Geospatial & Graph Routing |
 | 71 | ⏳ | Design a Proximity & Location-Based Discovery Service (like Yelp / Tinder / Find My) | Apple, Salesforce, Uber, Google | Geospatial Indexing |
-| 72 | ⏳ | Design a Real-Time Surge Pricing Engine Using Sliding Window Streams | Uber, Walmart, Amazon | Streaming & Pricing |
+| 72 | ✅ | [Design a Real-Time Surge Pricing Engine Using Sliding Window Streams](07-messaging-social-search-geospatial/72-realtime-surge-pricing-engine-sliding-window.md) | Uber, Walmart, Amazon | Streaming & Pricing |
 | 73 | ⏳ | Design a Distributed Social Graph & Degree-of-Separation Traversal Service (like LinkedIn) | Microsoft, Rubrik, Meta, Google | Graph Systems |
 
 ---
