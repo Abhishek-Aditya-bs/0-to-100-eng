@@ -93,7 +93,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 38 | ⏳ | Design a Multi-Tenant Resource Quota & Governor Limits Enforcement Service | Salesforce, Amazon, Microsoft, Google | Cloud SaaS Governance |
 | 39 | ⏳ | Design a Global Data & Record De-Duplication Service for Massive Ingestion Streams | Salesforce, Rubrik, Databricks, Amazon | Enterprise Data Platform |
 | 40 | ⏳ | Design an Enterprise Software Ordering & Volume Licensing Provisioning Service | Microsoft, Adobe, Salesforce | Enterprise SaaS Commerce |
-| 41 | ⏳ | Design a High-Throughput Event Bus & Reliable Webhook Delivery System (like Platform Events) | Salesforce, Stripe, Amazon, Intuit | Event-Driven Integrations |
+| 41 | ✅ | [Design a High-Throughput Event Bus & Reliable Webhook Delivery System (like Platform Events)](04-multi-tenant-saas-enterprise/41-high-throughput-event-bus-reliable-webhook-delivery.md) | Salesforce, Stripe, Amazon, Intuit | Event-Driven Integrations |
 | 42 | ⏳ | Design an Automated Cross-Organization Chained Workflow / Task Orchestration Engine | Intuit, Salesforce, Amazon, Microsoft | Enterprise Workflow Automation |
 | 43 | ⏳ | Design an Enterprise Secure Document Management & Search Platform (Upload, Scan, Index) | JPMorgan Chase, Adobe, Microsoft, Google | Enterprise Content Storage |
 | 44 | ⏳ | Design a Fine-Grained Role-Based Access Control (RBAC) & Permission Evaluation System | Intuit, Meta, Salesforce, Databricks, Google | Identity & Access Security |
