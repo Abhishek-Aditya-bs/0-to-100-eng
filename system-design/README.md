@@ -79,7 +79,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 31 | ✅ | [Design a Cloud Object Storage Service (like AWS S3)](03-backup-security-storage-infra/31-cloud-object-storage-service-aws-s3.md) | Amazon, Google, Microsoft, Databricks, Rubrik | Cloud Storage Infrastructure |
 | 32 | ⏳ | Design a Content Delivery Network (CDN) from Scratch | Amazon, Netflix, Apple, Google, Adobe | Edge & Network Infrastructure |
 | 33 | ⏳ | Design a Global Multi-Region Low-Latency Data Synchronization & Active-Active System | Goldman Sachs, Apple, Google, Amazon, Microsoft | Global Distributed Systems |
-| 34 | ⏳ | Design a Zero-Downtime Legacy-to-Cloud Cache or Database Migration Architecture | Salesforce, Intuit, JPMorgan Chase, Amazon | Cloud Modernization & Infra |
+| 34 | ✅ | [Design a Zero-Downtime Legacy-to-Cloud Cache or Database Migration Architecture](03-backup-security-storage-infra/34-zero-downtime-legacy-to-cloud-migration.md) | Salesforce, Intuit, JPMorgan Chase, Amazon | Cloud Modernization & Infra |
 | 35 | ⏳ | Design a Network / Distributed File System (like GFS / HDFS) | Google, Salesforce, Rubrik, Databricks, Microsoft | Distributed Storage |
 
 ---
@@ -88,13 +88,13 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
-| 36 | ⏳ | Design a Multi-Tenant CRM Database & Query Routing Engine (Noisy-Neighbor Isolation) | Salesforce, Microsoft, Intuit, Adobe | Multi-Tenant Cloud SaaS |
-| 37 | ⏳ | Design a Global Metadata-Driven Application & Dynamic Configuration Service | Salesforce, Intuit, Microsoft, Google | Multi-Tenant Platform |
-| 38 | ⏳ | Design a Multi-Tenant Resource Quota & Governor Limits Enforcement Service | Salesforce, Amazon, Microsoft, Google | Cloud SaaS Governance |
+| 36 | ✅ | [Design a Multi-Tenant CRM Database & Query Routing Engine (Noisy-Neighbor Isolation)](04-multi-tenant-saas-enterprise/36-multi-tenant-crm-database-query-routing-engine.md) | Salesforce, Microsoft, Intuit, Adobe | Multi-Tenant Cloud SaaS |
+| 37 | ✅ | [Design a Global Metadata-Driven Application & Dynamic Configuration Service](04-multi-tenant-saas-enterprise/37-global-metadata-driven-app-dynamic-config-service.md) | Salesforce, Intuit, Microsoft, Google | Multi-Tenant Platform |
+| 38 | ✅ | [Design a Multi-Tenant Resource Quota & Governor Limits Enforcement Service](04-multi-tenant-saas-enterprise/38-multi-tenant-resource-quota-governor-limits-service.md) | Salesforce, Amazon, Microsoft, Google | Cloud SaaS Governance |
 | 39 | ⏳ | Design a Global Data & Record De-Duplication Service for Massive Ingestion Streams | Salesforce, Rubrik, Databricks, Amazon | Enterprise Data Platform |
 | 40 | ⏳ | Design an Enterprise Software Ordering & Volume Licensing Provisioning Service | Microsoft, Adobe, Salesforce | Enterprise SaaS Commerce |
 | 41 | ✅ | [Design a High-Throughput Event Bus & Reliable Webhook Delivery System (like Platform Events)](04-multi-tenant-saas-enterprise/41-high-throughput-event-bus-reliable-webhook-delivery.md) | Salesforce, Stripe, Amazon, Intuit | Event-Driven Integrations |
-| 42 | ⏳ | Design an Automated Cross-Organization Chained Workflow / Task Orchestration Engine | Intuit, Salesforce, Amazon, Microsoft | Enterprise Workflow Automation |
+| 42 | ✅ | [Design an Automated Cross-Organization Chained Workflow / Task Orchestration Engine](04-multi-tenant-saas-enterprise/42-cross-org-chained-workflow-task-orchestration-engine.md) | Intuit, Salesforce, Amazon, Microsoft | Enterprise Workflow Automation |
 | 43 | ⏳ | Design an Enterprise Secure Document Management & Search Platform (Upload, Scan, Index) | JPMorgan Chase, Adobe, Microsoft, Google | Enterprise Content Storage |
 | 44 | ⏳ | Design a Fine-Grained Role-Based Access Control (RBAC) & Permission Evaluation System | Intuit, Meta, Salesforce, Databricks, Google | Identity & Access Security |
 
