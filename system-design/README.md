@@ -96,7 +96,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 41 | ✅ | [Design a High-Throughput Event Bus & Reliable Webhook Delivery System (like Platform Events)](04-multi-tenant-saas-enterprise/41-high-throughput-event-bus-reliable-webhook-delivery.md) | Salesforce, Stripe, Amazon, Intuit | Event-Driven Integrations |
 | 42 | ✅ | [Design an Automated Cross-Organization Chained Workflow / Task Orchestration Engine](04-multi-tenant-saas-enterprise/42-cross-org-chained-workflow-task-orchestration-engine.md) | Intuit, Salesforce, Amazon, Microsoft | Enterprise Workflow Automation |
 | 43 | ✅ | [Design an Enterprise Secure Document Management & Search Platform (Upload, Scan, Index)](04-multi-tenant-saas-enterprise/43-enterprise-secure-document-management-search-platform.md) | JPMorgan Chase, Adobe, Microsoft, Google | Enterprise Content Storage |
-| 44 | ⏳ | Design a Fine-Grained Role-Based Access Control (RBAC) & Permission Evaluation System | Intuit, Meta, Salesforce, Databricks, Google | Identity & Access Security |
+| 44 | ✅ | [Design a Fine-Grained Role-Based Access Control (RBAC) & Permission Evaluation System](04-multi-tenant-saas-enterprise/44-fine-grained-rbac-permission-evaluation-system.md) | Intuit, Meta, Salesforce, Databricks, Google | Identity & Access Security |
 
 ---
 
@@ -105,13 +105,13 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
 | 45 | ✅ | [Design a Global Real-Time Omnichannel Inventory Management System (Stores + Warehouses)](05-ecommerce-retail-inventory-logistics/45-global-realtime-omnichannel-inventory-management.md) | Walmart, Amazon, Apple | Retail & Supply Chain |
-| 46 | ⏳ | Design an E-Commerce Flash Sale & High-Concurrency Checkout System (Black Friday Scale) | Walmart, Amazon, Intuit, Microsoft | High-Concurrency E-Commerce |
+| 46 | ✅ | [Design an E-Commerce Flash Sale & High-Concurrency Checkout System (Black Friday Scale)](05-ecommerce-retail-inventory-logistics/46-ecommerce-flash-sale-high-concurrency-checkout.md) | Walmart, Amazon, Intuit, Microsoft | High-Concurrency E-Commerce |
 | 47 | ⏳ | Design an Omnichannel Order Fulfillment & Dynamic Routing System (Pickup vs. Ship) | Walmart, Amazon | Retail Logistics & Fulfillment |
-| 48 | ⏳ | Design a Large-Scale E-Commerce Product Catalog, Search & Ranking System | Walmart, Amazon, Google, Apple | E-Commerce Search & Discovery |
-| 49 | ⏳ | Design a Real-Time Dynamic Pricing Engine (Demand, Inventory & Competitor Signals) | Walmart, Amazon, Uber | Retail & Marketplace Pricing |
-| 50 | ⏳ | Design an E-Commerce Past Order History & Search Service (CQRS Architecture) | Walmart, Amazon | E-Commerce Data Access |
-| 51 | ⏳ | Design an Amazon Locker Allocation, Drop-Off & Pickup Management System | Amazon, Walmart | Physical-Digital Logistics |
-| 52 | ⏳ | Design a Real-Time Package Delivery Tracking & Proof-of-Delivery Workflow | Amazon, Walmart, Uber | Supply Chain & Tracking |
+| 48 | ✅ | [Design a Large-Scale E-Commerce Product Catalog, Search & Ranking System](05-ecommerce-retail-inventory-logistics/48-ecommerce-product-catalog-search-ranking-system.md) | Walmart, Amazon, Google, Apple | E-Commerce Search & Discovery |
+| 49 | ✅ | [Design a Real-Time Dynamic Pricing Engine (Demand, Inventory & Competitor Signals)](05-ecommerce-retail-inventory-logistics/49-realtime-dynamic-pricing-engine.md) | Walmart, Amazon, Uber | Retail & Marketplace Pricing |
+| 50 | ✅ | [Design an E-Commerce Past Order History & Search Service (CQRS Architecture)](05-ecommerce-retail-inventory-logistics/50-ecommerce-past-order-history-search-cqrs.md) | Walmart, Amazon | E-Commerce Data Access |
+| 51 | ✅ | [Design an Amazon Locker Allocation, Drop-Off & Pickup Management System](05-ecommerce-retail-inventory-logistics/51-amazon-locker-allocation-dropoff-pickup-system.md) | Amazon, Walmart | Physical-Digital Logistics |
+| 52 | ✅ | [Design a Real-Time Package Delivery Tracking & Proof-of-Delivery Workflow](05-ecommerce-retail-inventory-logistics/52-realtime-package-delivery-tracking-proof-of-delivery.md) | Amazon, Walmart, Uber | Supply Chain & Tracking |
 | 53 | ⏳ | Design a High-Concurrency Event/Movie Ticket Booking System (like Ticketmaster / BookMyShow) | Apple, Salesforce, Walmart, Adobe, Amazon | Concurrency & Reservations |
 | 54 | ⏳ | Design a High-Concurrency Limited-Inventory Voucher / "First N Users Free" Allocation System | Intuit, Walmart, Amazon, Goldman Sachs | Concurrency & Locking |
 
