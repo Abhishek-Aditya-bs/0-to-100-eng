@@ -2,11 +2,11 @@
 
 [← Back to `0-to-100-eng` Hub](../README.md)
 
-> **Progress:** **54 / 105** guides published (`01–16` FinTech ✅ · `17–26` Data Platforms ✅ · `27–35` Storage & Security ✅ · `36–44` Multi-Tenant SaaS ✅ · `45–54` E-Commerce & Logistics ✅)
+> **Progress:** **83 / 105** guides published (`01–16` FinTech ✅ · `17–26` Data Platforms ✅ · `27–35` Storage & Security ✅ · `36–44` Multi-Tenant SaaS ✅ · `45–54` E-Commerce ✅ · `55–62` Collab & Media ✅ · `63–73` Social, Search & Geo ✅ · `74–83` Core Distributed Blocks ✅)
 
 Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guides optimized for both desktop and mobile GitHub reading, complete with compact ASCII diagrams (`<= 78` chars wide), data models, API contracts, architectural deep dives, trade-off matrices, failure modes, curveball Q&As, and 30-second quick-recall cheat sheets.
 
-**Quick Jump:** [1. FinTech (16/16)](#1-fintech-banking-trading--payments) · [2. Data Platforms (10/10)](#2-data-platforms-lakehouse-streaming--big-data-infrastructure) · [3. Storage & Security (9/9)](#3-backup-security-storage--core-infrastructure) · [4. Multi-Tenant SaaS (9/9)](#4-multi-tenant-saas-enterprise-platforms--cloud-workflows) · [5. E-Commerce (10/10)](#5-e-commerce-retail-inventory--logistics) · [6. Collab & Media](#6-real-time-collaboration-creative-assets--media-streaming) · [7. Social & Geo](#7-messaging-social-feeds-search--geospatial-systems) · [8. Distributed Blocks](#8-core-distributed-systems-building-blocks) · [9. AI/LLM/RAG](#9-modern-ai-llm-rag--agentic-systems-20252026) · [10. LLD](#10-high-frequency-low-level-design-lld--concurrency-systems)
+**Quick Jump:** [1. FinTech (16/16)](#1-fintech-banking-trading--payments) · [2. Data Platforms (10/10)](#2-data-platforms-lakehouse-streaming--big-data-infrastructure) · [3. Storage & Security (9/9)](#3-backup-security-storage--core-infrastructure) · [4. Multi-Tenant SaaS (9/9)](#4-multi-tenant-saas-enterprise-platforms--cloud-workflows) · [5. E-Commerce (10/10)](#5-e-commerce-retail-inventory--logistics) · [6. Collab & Media (8/8)](#6-real-time-collaboration-creative-assets--media-streaming) · [7. Social & Geo (11/11)](#7-messaging-social-feeds-search--geospatial-systems) · [8. Distributed Blocks (10/10)](#8-core-distributed-systems-building-blocks) · [9. AI/LLM/RAG](#9-modern-ai-llm-rag--agentic-systems-20252026) · [10. LLD](#10-high-frequency-low-level-design-lld--concurrency-systems)
 
 ## Company Focus Quick-Index
 
@@ -123,7 +123,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | :---: | :---: | :--- | :--- | :--- |
 | 55 | ✅ | [Design a Real-Time Collaborative Document or Vector Editor (like Google Docs / Figma / Adobe Express)](06-realtime-collaboration-media-streaming/55-realtime-collaborative-document-vector-editor.md) | Adobe, Google, Microsoft, Amazon | Real-Time Collaboration (OT/CRDT) |
 | 56 | ✅ | [Design a Cloud Storage & Multi-Device Sync Engine with Conflict Resolution (like iCloud / Google Drive)](06-realtime-collaboration-media-streaming/56-cloud-storage-multi-device-sync-engine.md) | Apple, Google, Adobe, Microsoft, Amazon | Cloud Storage & Device Sync |
-| 57 | ⏳ | Design a Large-Scale Digital Asset Management (DAM) & Media Preview Pipeline (Creative Cloud) | Adobe, Apple, Meta, Google | Rich Media & Binary Pipelines |
+| 57 | ✅ | [Design a Large-Scale Digital Asset Management (DAM) & Media Preview Pipeline (Creative Cloud)](06-realtime-collaboration-media-streaming/57-large-scale-digital-asset-management-dam-pipeline.md) | Adobe, Apple, Meta, Google | Rich Media & Binary Pipelines |
 | 58 | ✅ | [Design a Global Video Streaming Platform (like YouTube / Netflix / Prime Video)](06-realtime-collaboration-media-streaming/58-global-video-streaming-platform-youtube-netflix.md) | Google, Netflix, Amazon, Apple, Meta | Media Streaming & CDN |
 | 59 | ✅ | [Design a Distributed Asynchronous Video Transcoding & Rendering Pipeline](06-realtime-collaboration-media-streaming/59-distributed-async-video-transcoding-rendering-pipeline.md) | Netflix, Adobe, Google, Amazon, Meta | Media Compute Pipelines |
 | 60 | ✅ | [Design a Music & Podcast Streaming Infrastructure with Offline Downloads (like Apple Music / Spotify)](06-realtime-collaboration-media-streaming/60-music-podcast-streaming-offline-downloads.md) | Apple, Amazon, Google | Audio Streaming & Edge Caching |
@@ -138,15 +138,15 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | :---: | :---: | :--- | :--- | :--- |
 | 63 | ✅ | [Design a Real-Time Distributed Chat & Messaging System (like WhatsApp / iMessage / Teams)](07-messaging-social-search-geospatial/63-realtime-distributed-chat-messaging-whatsapp-teams.md) | Apple, Microsoft, Meta, Google, Amazon | Real-Time Messaging |
 | 64 | ✅ | [Design a Social Media News Feed & Timeline Generation System (like X / Twitter / Facebook)](07-messaging-social-search-geospatial/64-social-media-news-feed-timeline-generation.md) | Meta, Goldman Sachs, Google, Amazon | Social Graph & Fan-Out |
-| 65 | ⏳ | Design a Real-Time News Aggregation & Personalization Feed (like Google News) | Google, Apple, Meta | Content Aggregation & Feeds |
-| 66 | ⏳ | Design a Web-Scale Search Engine (Distributed Web Crawler, Inverted Index & Ranking) | Google, Microsoft, Amazon | Search Infrastructure |
-| 67 | ⏳ | Design a Global Low-Latency Typeahead / Search Autocomplete Service | Google, Adobe, Amazon, Walmart, Microsoft | Search & Edge Caching |
-| 68 | ⏳ | Design a Ride-Sharing Dispatch & Real-Time Location Tracking Service (like Uber) | Uber, Google, Amazon, Meta | Geospatial & Real-Time Matching |
-| 69 | ⏳ | Design a Multi-Party Food Delivery Marketplace & ETA Prediction System (like UberEats) | Uber, Amazon, Salesforce, Walmart | Logistics & Matching |
-| 70 | ⏳ | Design a Global Navigation, Maps & Real-Time Traffic Routing Service (like Google / Apple Maps) | Google, Apple, Uber | Geospatial & Graph Routing |
-| 71 | ⏳ | Design a Proximity & Location-Based Discovery Service (like Yelp / Tinder / Find My) | Apple, Salesforce, Uber, Google | Geospatial Indexing |
+| 65 | ✅ | [Design a Real-Time News Aggregation & Personalization Feed (like Google News)](07-messaging-social-search-geospatial/65-realtime-news-aggregation-personalization-feed.md) | Google, Apple, Meta | Content Aggregation & Feeds |
+| 66 | ✅ | [Design a Web-Scale Search Engine (Distributed Web Crawler, Inverted Index & Ranking)](07-messaging-social-search-geospatial/66-web-scale-search-engine-crawler-inverted-index.md) | Google, Microsoft, Amazon | Search Infrastructure |
+| 67 | ✅ | [Design a Global Low-Latency Typeahead / Search Autocomplete Service](07-messaging-social-search-geospatial/67-global-low-latency-typeahead-search-autocomplete.md) | Google, Adobe, Amazon, Walmart, Microsoft | Search & Edge Caching |
+| 68 | ✅ | [Design a Ride-Sharing Dispatch & Real-Time Location Tracking Service (like Uber)](07-messaging-social-search-geospatial/68-ride-sharing-dispatch-realtime-location-tracking-uber.md) | Uber, Google, Amazon, Meta | Geospatial & Real-Time Matching |
+| 69 | ✅ | [Design a Multi-Party Food Delivery Marketplace & ETA Prediction System (like UberEats)](07-messaging-social-search-geospatial/69-multi-party-food-delivery-marketplace-eta-prediction.md) | Uber, Amazon, Salesforce, Walmart | Logistics & Matching |
+| 70 | ✅ | [Design a Global Navigation, Maps & Real-Time Traffic Routing Service (like Google / Apple Maps)](07-messaging-social-search-geospatial/70-global-navigation-maps-realtime-traffic-routing.md) | Google, Apple, Uber | Geospatial & Graph Routing |
+| 71 | ✅ | [Design a Proximity & Location-Based Discovery Service (like Yelp / Tinder / Find My)](07-messaging-social-search-geospatial/71-proximity-location-based-discovery-yelp-find-my.md) | Apple, Salesforce, Uber, Google | Geospatial Indexing |
 | 72 | ✅ | [Design a Real-Time Surge Pricing Engine Using Sliding Window Streams](07-messaging-social-search-geospatial/72-realtime-surge-pricing-engine-sliding-window.md) | Uber, Walmart, Amazon | Streaming & Pricing |
-| 73 | ⏳ | Design a Distributed Social Graph & Degree-of-Separation Traversal Service (like LinkedIn) | Microsoft, Rubrik, Meta, Google | Graph Systems |
+| 73 | ✅ | [Design a Distributed Social Graph & Degree-of-Separation Traversal Service (like LinkedIn)](07-messaging-social-search-geospatial/73-distributed-social-graph-degree-of-separation-linkedin.md) | Microsoft, Rubrik, Meta, Google | Graph Systems |
 
 ---
 
@@ -154,16 +154,16 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
-| 74 | ⏳ | Design a Distributed Rate Limiter & API Gateway (with Priority/VIP Tiers & Multi-Region Sync) | Apple, Intuit, Adobe, Salesforce, Google, Amazon, Netflix | Core Infrastructure |
-| 75 | ⏳ | Design a Distributed Task / Delayed Job / Cron Scheduler (At-Least-Once & Exactly-Once) | Salesforce, Microsoft, Rubrik, Google, Amazon | Distributed Orchestration |
-| 76 | ⏳ | Design a Distributed Message Queue / Pub-Sub Broker (like Apache Kafka / AWS SQS) | Rubrik, Amazon, Salesforce, Goldman Sachs, Microsoft, Google | Messaging Infrastructure |
-| 77 | ⏳ | Design a Multi-Channel Distributed Notification & Alerting System (Push/SMS/Email/APNs) | Walmart, Intuit, Salesforce, Apple, Amazon, JPMorgan Chase | Notification Platform |
-| 78 | ⏳ | Design a Distributed Key-Value Store (like DynamoDB / Cassandra) | Amazon, Apple, Google, Databricks, Microsoft | Distributed Databases |
-| 79 | ⏳ | Design a Distributed In-Memory Caching Layer (like Redis / Memcached) | Apple, Goldman Sachs, Netflix, Salesforce, Amazon, Google | Caching Infrastructure |
-| 80 | ⏳ | Design a Globally Distributed Strongly Consistent Database (like Google Spanner) | Google, Microsoft, Amazon, Goldman Sachs | Distributed Databases |
-| 81 | ⏳ | Design a Distributed Unique ID Generator (like Snowflake IDs) | Goldman Sachs, JPMorgan Chase, Amazon, Google, Meta | Distributed Primitives |
-| 82 | ⏳ | Design a Distributed Lock Manager & Coordination Service (like ZooKeeper / etcd) | Rubrik, Databricks, Google, Amazon, Salesforce | Distributed Consensus |
-| 83 | ⏳ | Design a Scalable URL Shortener / Pastebin Service | Intuit, Amazon, Google, Microsoft, Adobe | Classic Web Scale |
+| 74 | ✅ | [Design a Distributed Rate Limiter & API Gateway (with Priority/VIP Tiers & Multi-Region Sync)](08-core-distributed-systems/74-distributed-rate-limiter-api-gateway-multi-region.md) | Apple, Intuit, Adobe, Salesforce, Google, Amazon, Netflix | Core Infrastructure |
+| 75 | ✅ | [Design a Distributed Task / Delayed Job / Cron Scheduler (At-Least-Once & Exactly-Once)](08-core-distributed-systems/75-distributed-task-delayed-job-cron-scheduler.md) | Salesforce, Microsoft, Rubrik, Google, Amazon | Distributed Orchestration |
+| 76 | ✅ | [Design a Distributed Message Queue / Pub-Sub Broker (like Apache Kafka / AWS SQS)](08-core-distributed-systems/76-distributed-message-queue-pub-sub-kafka-sqs.md) | Rubrik, Amazon, Salesforce, Goldman Sachs, Microsoft, Google | Messaging Infrastructure |
+| 77 | ✅ | [Design a Multi-Channel Distributed Notification & Alerting System (Push/SMS/Email/APNs)](08-core-distributed-systems/77-multi-channel-distributed-notification-alerting-system.md) | Walmart, Intuit, Salesforce, Apple, Amazon, JPMorgan Chase | Notification Platform |
+| 78 | ✅ | [Design a Distributed Key-Value Store (like DynamoDB / Cassandra)](08-core-distributed-systems/78-distributed-key-value-store-dynamodb-cassandra.md) | Amazon, Apple, Google, Databricks, Microsoft | Distributed Databases |
+| 79 | ✅ | [Design a Distributed In-Memory Caching Layer (like Redis / Memcached)](08-core-distributed-systems/79-distributed-in-memory-caching-layer-redis-memcached.md) | Apple, Goldman Sachs, Netflix, Salesforce, Amazon, Google | Caching Infrastructure |
+| 80 | ✅ | [Design a Globally Distributed Strongly Consistent Database (like Google Spanner)](08-core-distributed-systems/80-globally-distributed-strongly-consistent-db-spanner.md) | Google, Microsoft, Amazon, Goldman Sachs | Distributed Databases |
+| 81 | ✅ | [Design a Distributed Unique ID Generator (like Snowflake IDs)](08-core-distributed-systems/81-distributed-unique-id-generator-snowflake.md) | Goldman Sachs, JPMorgan Chase, Amazon, Google, Meta | Distributed Primitives |
+| 82 | ✅ | [Design a Distributed Lock Manager & Coordination Service (like ZooKeeper / etcd)](08-core-distributed-systems/82-distributed-lock-manager-coordination-zookeeper-etcd.md) | Rubrik, Databricks, Google, Amazon, Salesforce | Distributed Consensus |
+| 83 | ✅ | [Design a Scalable URL Shortener / Pastebin Service](08-core-distributed-systems/83-scalable-url-shortener-pastebin-service.md) | Intuit, Amazon, Google, Microsoft, Adobe | Classic Web Scale |
 
 ---
 

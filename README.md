@@ -10,7 +10,7 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 
 | Track | Entry Point | Progress | Focus |
 | :--- | :--- | :---: | :--- |
-| **System Design (HLD)** | [`system-design/`](system-design/README.md) | **54 / 105** | 105 staff-level interview guides across 10 domains + Company Focus Index |
+| **System Design (HLD)** | [`system-design/`](system-design/README.md) | **83 / 105** | 105 staff-level interview guides across 10 domains + Company Focus Index |
 | **Reading Docs & Notes** | [`reading-docs/`](reading-docs/README.md) | **2 Masterclasses** | Course-replacing deep-dive handbooks (Data Engineering/PySpark & Kubernetes) |
 | **Low-Level Design (LLD)** | [`lld/`](lld/README.md) | Coming Soon | Class diagrams, design patterns, concurrency primitives & machine coding |
 | **DSA & LeetCode** | [`dsa-leetcode/`](dsa-leetcode/README.md) | Coming Soon | Algorithm pattern playbooks, complexity trade-offs & clean templates |
@@ -27,7 +27,10 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 │   ├── 02-data-platforms-lakehouse-streaming/     # Guides 17-26 (10/10)
 │   ├── 03-backup-security-storage-infra/          # Guides 27-35 (9/9)
 │   ├── 04-multi-tenant-saas-enterprise/           # Guides 36-44 (9/9)
-│   └── 05-ecommerce-retail-inventory-logistics/   # Guides 45-54 (10/10)
+│   ├── 05-ecommerce-retail-inventory-logistics/   # Guides 45-54 (10/10)
+│   ├── 06-realtime-collaboration-media-streaming/ # Guides 55-62 (8/8)
+│   ├── 07-messaging-social-search-geospatial/     # Guides 63-73 (11/11)
+│   └── 08-core-distributed-systems/               # Guides 74-83 (10/10)
 ├── reading-docs/
 │   ├── README.md                                  # Reading docs index
 │   ├── 01-data-engineering-pyspark-...md          # Data Eng Masterclass
@@ -38,7 +41,7 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 
 ---
 
-## System Design Progress (`54 / 105`)
+## System Design Progress (`83 / 105`)
 
 Browse every individual problem statement and the **Company Focus Quick-Index** in [`system-design/README.md`](system-design/README.md).
 
@@ -49,9 +52,9 @@ Browse every individual problem statement and the **Company Focus Quick-Index** 
 | 03 | **Backup, Security, Storage & Core Infrastructure** | `27–35` | **9 / 9** ✅ | [Index](system-design/README.md#3-backup-security-storage--core-infrastructure) · [Folder](system-design/03-backup-security-storage-infra) |
 | 04 | **Multi-Tenant SaaS, Enterprise Platforms & Workflows** | `36–44` | **9 / 9** ✅ | [Index](system-design/README.md#4-multi-tenant-saas-enterprise-platforms--cloud-workflows) · [Folder](system-design/04-multi-tenant-saas-enterprise) |
 | 05 | **E-Commerce, Retail, Inventory & Logistics** | `45–54` | **10 / 10** ✅ | [Index](system-design/README.md#5-e-commerce-retail-inventory--logistics) · [Folder](system-design/05-ecommerce-retail-inventory-logistics) |
-| 06 | Real-Time Collaboration, Creative Assets & Media | `55–62` | `0 / 8` ⏳ | [Index](system-design/README.md#6-real-time-collaboration-creative-assets--media-streaming) |
-| 07 | Messaging, Social Feeds, Search & Geospatial | `63–73` | `0 / 11` ⏳ | [Index](system-design/README.md#7-messaging-social-feeds-search--geospatial-systems) |
-| 08 | Core Distributed Systems Building Blocks | `74–83` | `0 / 10` ⏳ | [Index](system-design/README.md#8-core-distributed-systems-building-blocks) |
+| 06 | **Real-Time Collaboration, Creative Assets & Media** | `55–62` | **8 / 8** ✅ | [Index](system-design/README.md#6-real-time-collaboration-creative-assets--media-streaming) · [Folder](system-design/06-realtime-collaboration-media-streaming) |
+| 07 | **Messaging, Social Feeds, Search & Geospatial** | `63–73` | **11 / 11** ✅ | [Index](system-design/README.md#7-messaging-social-feeds-search--geospatial-systems) · [Folder](system-design/07-messaging-social-search-geospatial) |
+| 08 | **Core Distributed Systems Building Blocks** | `74–83` | **10 / 10** ✅ | [Index](system-design/README.md#8-core-distributed-systems-building-blocks) · [Folder](system-design/08-core-distributed-systems) |
 | 09 | Modern AI, LLM, RAG & Agentic Systems (2025–2026) | `84–95` | `0 / 12` ⏳ | [Index](system-design/README.md#9-modern-ai-llm-rag--agentic-systems-20252026) |
 | 10 | High-Frequency LLD & Concurrency Systems | `96–105` | `0 / 10` ⏳ | [Index](system-design/README.md#10-high-frequency-low-level-design-lld--concurrency-systems) |
 
