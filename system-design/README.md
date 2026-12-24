@@ -182,7 +182,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 92 | ✅ | [Design a Large-Scale Offline Batch ML Inference Pipeline with Progress-Aware Retries](09-ai-llm-rag-agentic-systems/92-large-scale-offline-batch-ml-inference-pipeline.md) | Google, Databricks, Amazon, Meta | ML Batch Infrastructure |
 | 93 | ✅ | [Design a Multi-Tenant Enterprise Copilot for Long-Document Analysis & Grounded Citations](09-ai-llm-rag-agentic-systems/93-multi-tenant-enterprise-copilot-long-document-citations.md) | Microsoft, Adobe, Salesforce, Intuit | Enterprise GenAI |
 | 94 | ✅ | [Design a Personalized Recommendation Engine (Candidate Generation, Ranking & Serving)](09-ai-llm-rag-agentic-systems/94-personalized-recommendation-engine-candidate-ranking.md) | Amazon, Netflix, Google, Meta, Walmart | ML Recommendations |
-| 95 | ⏳ | Design an AI Content Moderation & Multi-Modal Document Classification Pipeline | Meta, Google, Amazon, Adobe, Intuit | Trust, Safety & AI Pipelines |
+| 95 | ✅ | [Design an AI Content Moderation & Multi-Modal Document Classification Pipeline](09-ai-llm-rag-agentic-systems/95-ai-content-moderation-multimodal-classification-pipeline.md) | Meta, Google, Amazon, Adobe, Intuit | Trust, Safety & AI Pipelines |
 
 ---
 
@@ -195,7 +195,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 98 | ✅ | [Design a Thread-Safe Bounded Blocking Queue & Custom Reader-Writer Lock from Scratch](10-lld-and-concurrency/98-thread-safe-bounded-blocking-queue-rw-lock-lld.md) | Rubrik, Goldman Sachs, Salesforce, Adobe | Systems Coding & Concurrency |
 | 99 | ✅ | [Design a Multi-Level Parking Lot / Contiguous Resource Allocation System](10-lld-and-concurrency/99-multi-level-parking-lot-contiguous-resource-allocation-lld.md) | Microsoft, Walmart, Adobe, Amazon, Rubrik | OOD & Concurrency LLD |
 | 100 | ✅ | [Design a Shopping Cart, Checkout & Inventory Locking Engine (Optimistic vs. Pessimistic)](10-lld-and-concurrency/100-shopping-cart-checkout-inventory-locking-engine-lld.md) | Microsoft, Walmart, Amazon, Adobe | E-Commerce LLD |
-| 101 | ⏳ | Design an Extensible Multi-Provider Notification Service Framework (Fallback & Retries) | Walmart, Salesforce, JPMorgan Chase | Design Patterns & LLD |
+| 101 | ✅ | [Design an Extensible Multi-Provider Notification Service Framework (Fallback & Retries)](10-lld-and-concurrency/101-extensible-multi-provider-notification-framework-lld.md) | Walmart, Salesforce, JPMorgan Chase | Design Patterns & LLD |
 | 102 | ⏳ | Design a Splitwise / Multi-Tenant Expense Sharing & Settlement Service | Adobe, Amazon, Intuit, JPMorgan Chase | FinTech OOD & LLD |
 | 103 | ⏳ | Design a Concurrent Elevator Control System | Apple, Amazon, Microsoft, Goldman Sachs | State Machine & LLD |
 | 104 | ⏳ | Design a Sliding-Window Rate Limiter / Log Metrics Aggregator Data Structure | Goldman Sachs, Databricks, Rubrik, Apple | Systems Coding & LLD |
