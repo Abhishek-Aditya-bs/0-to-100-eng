@@ -10,9 +10,9 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 
 | Track | Entry Point | Progress | Focus |
 | :--- | :--- | :---: | :--- |
-| **System Design (HLD)** | [`system-design/`](system-design/README.md) | **83 / 105** | 105 staff-level interview guides across 10 domains + Company Focus Index |
+| **System Design (HLD + LLD)** | [`system-design/`](system-design/README.md) | **105 / 105** ✅ | Complete 105-guide staff-level interview library across 10 domains + Company Focus Index |
+| **Low-Level Design (LLD)** | [`lld/`](lld/README.md) | **10 / 10** ✅ | Class diagrams, design patterns, thread-safe concurrency primitives & production Java skeletons |
 | **Reading Docs & Notes** | [`reading-docs/`](reading-docs/README.md) | **2 Masterclasses** | Course-replacing deep-dive handbooks (Data Engineering/PySpark & Kubernetes) |
-| **Low-Level Design (LLD)** | [`lld/`](lld/README.md) | Coming Soon | Class diagrams, design patterns, concurrency primitives & machine coding |
 | **DSA & LeetCode** | [`dsa-leetcode/`](dsa-leetcode/README.md) | Coming Soon | Algorithm pattern playbooks, complexity trade-offs & clean templates |
 
 ---
@@ -23,25 +23,28 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 0-to-100-eng/
 ├── system-design/
 │   ├── README.md                                  # Full 105-guide index
-│   ├── 01-fintech-banking-trading-payments/       # Guides 01-16 (16/16)
-│   ├── 02-data-platforms-lakehouse-streaming/     # Guides 17-26 (10/10)
-│   ├── 03-backup-security-storage-infra/          # Guides 27-35 (9/9)
-│   ├── 04-multi-tenant-saas-enterprise/           # Guides 36-44 (9/9)
-│   ├── 05-ecommerce-retail-inventory-logistics/   # Guides 45-54 (10/10)
-│   ├── 06-realtime-collaboration-media-streaming/ # Guides 55-62 (8/8)
-│   ├── 07-messaging-social-search-geospatial/     # Guides 63-73 (11/11)
-│   └── 08-core-distributed-systems/               # Guides 74-83 (10/10)
+│   ├── 01-fintech-banking-trading-payments/       # Guides 01-16  (16/16)
+│   ├── 02-data-platforms-lakehouse-streaming/     # Guides 17-26  (10/10)
+│   ├── 03-backup-security-storage-infra/          # Guides 27-35  (9/9)
+│   ├── 04-multi-tenant-saas-enterprise/           # Guides 36-44  (9/9)
+│   ├── 05-ecommerce-retail-inventory-logistics/   # Guides 45-54  (10/10)
+│   ├── 06-realtime-collaboration-media-streaming/ # Guides 55-62  (8/8)
+│   ├── 07-messaging-social-search-geospatial/     # Guides 63-73  (11/11)
+│   ├── 08-core-distributed-systems/               # Guides 74-83  (10/10)
+│   ├── 09-ai-llm-rag-agentic-systems/             # Guides 84-95  (12/12)
+│   └── 10-lld-and-concurrency/                    # Guides 96-105 (10/10)
+├── lld/
+│   └── README.md                                  # Curated LLD quick-index
 ├── reading-docs/
 │   ├── README.md                                  # Reading docs index
 │   ├── 01-data-engineering-pyspark-...md          # Data Eng Masterclass
 │   └── 02-kubernetes-zero-to-production-...md     # Kubernetes Masterclass
-├── lld/                                           # Upcoming LLD track
 └── dsa-leetcode/                                  # Upcoming DSA track
 ```
 
 ---
 
-## System Design Progress (`83 / 105`)
+## System Design & LLD Roadmap (`105 / 105` — 100% ✅)
 
 Browse every individual problem statement and the **Company Focus Quick-Index** in [`system-design/README.md`](system-design/README.md).
 
@@ -55,8 +58,8 @@ Browse every individual problem statement and the **Company Focus Quick-Index** 
 | 06 | **Real-Time Collaboration, Creative Assets & Media** | `55–62` | **8 / 8** ✅ | [Index](system-design/README.md#6-real-time-collaboration-creative-assets--media-streaming) · [Folder](system-design/06-realtime-collaboration-media-streaming) |
 | 07 | **Messaging, Social Feeds, Search & Geospatial** | `63–73` | **11 / 11** ✅ | [Index](system-design/README.md#7-messaging-social-feeds-search--geospatial-systems) · [Folder](system-design/07-messaging-social-search-geospatial) |
 | 08 | **Core Distributed Systems Building Blocks** | `74–83` | **10 / 10** ✅ | [Index](system-design/README.md#8-core-distributed-systems-building-blocks) · [Folder](system-design/08-core-distributed-systems) |
-| 09 | Modern AI, LLM, RAG & Agentic Systems (2025–2026) | `84–95` | `0 / 12` ⏳ | [Index](system-design/README.md#9-modern-ai-llm-rag--agentic-systems-20252026) |
-| 10 | High-Frequency LLD & Concurrency Systems | `96–105` | `0 / 10` ⏳ | [Index](system-design/README.md#10-high-frequency-low-level-design-lld--concurrency-systems) |
+| 09 | **Modern AI, LLM, RAG & Agentic Systems (2025–2026)** | `84–95` | **12 / 12** ✅ | [Index](system-design/README.md#9-modern-ai-llm-rag--agentic-systems-20252026) · [Folder](system-design/09-ai-llm-rag-agentic-systems) |
+| 10 | **High-Frequency LLD & Concurrency Systems** | `96–105` | **10 / 10** ✅ | [Index](system-design/README.md#10-high-frequency-low-level-design-lld--concurrency-systems) · [Folder](system-design/10-lld-and-concurrency) |
 
 ---
 
@@ -71,11 +74,11 @@ Browse every individual problem statement and the **Company Focus Quick-Index** 
 
 1. **Problem Overview & Core Architectural Tensions** — what makes the system hard at scale
 2. **Requirements & SLOs** — functional scope, latency/availability targets, and intentional exclusions
-3. **Back-of-the-Envelope Estimations** — math tied directly to architectural choices
+3. **Back-of-the-Envelope Estimations** — math tied directly to architectural choices *(replaced by Core Entities & Class Diagrams in LLD guides)*
 4. **Core Entities & Data Model** — storage engine selection, sharding keys, and concrete schemas
 5. **API & Protocol Contracts** — REST/gRPC/binary/event interfaces with idempotency semantics
 6. **High-Level Design (HLD)** — ASCII architecture diagram + numbered write/read walkthroughs
 7. **Deep Dives & Trade-Off Matrices** — 4–5 hardest bottlenecks compared cleanly with chosen designs
-8. **Failure Modes, Resiliency & Day-2 Ops** — outages, bulkheads, observability, security & compliance
+8. **Failure Modes, Resiliency & Day-2 Ops** — outages, bulkheads, observability, security & compliance *(plus clean thread-safe Java skeletons in LLD guides)*
 9. **Interviewer Curveballs** — 6 sharp follow-up questions with crisp answers
 10. **30-Second Quick-Recall Cheat Sheet** — high-signal table for fast pre-interview revision

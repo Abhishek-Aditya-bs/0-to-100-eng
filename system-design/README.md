@@ -2,11 +2,11 @@
 
 [← Back to `0-to-100-eng` Hub](../README.md)
 
-> **Progress:** **83 / 105** guides published (`01–16` FinTech ✅ · `17–26` Data Platforms ✅ · `27–35` Storage & Security ✅ · `36–44` Multi-Tenant SaaS ✅ · `45–54` E-Commerce ✅ · `55–62` Collab & Media ✅ · `63–73` Social, Search & Geo ✅ · `74–83` Core Distributed Blocks ✅)
+> **Progress:** **105 / 105 (100% Complete!)** — All 10 Domains Published (`01–16` FinTech ✅ · `17–26` Data Platforms ✅ · `27–35` Storage & Security ✅ · `36–44` Multi-Tenant SaaS ✅ · `45–54` E-Commerce ✅ · `55–62` Collab & Media ✅ · `63–73` Social, Search & Geo ✅ · `74–83` Core Distributed Blocks ✅ · `84–95` Modern AI/LLM/RAG ✅ · `96–105` LLD & Concurrency ✅)
 
 Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guides optimized for both desktop and mobile GitHub reading, complete with compact ASCII diagrams (`<= 78` chars wide), data models, API contracts, architectural deep dives, trade-off matrices, failure modes, curveball Q&As, and 30-second quick-recall cheat sheets.
 
-**Quick Jump:** [1. FinTech (16/16)](#1-fintech-banking-trading--payments) · [2. Data Platforms (10/10)](#2-data-platforms-lakehouse-streaming--big-data-infrastructure) · [3. Storage & Security (9/9)](#3-backup-security-storage--core-infrastructure) · [4. Multi-Tenant SaaS (9/9)](#4-multi-tenant-saas-enterprise-platforms--cloud-workflows) · [5. E-Commerce (10/10)](#5-e-commerce-retail-inventory--logistics) · [6. Collab & Media (8/8)](#6-real-time-collaboration-creative-assets--media-streaming) · [7. Social & Geo (11/11)](#7-messaging-social-feeds-search--geospatial-systems) · [8. Distributed Blocks (10/10)](#8-core-distributed-systems-building-blocks) · [9. AI/LLM/RAG](#9-modern-ai-llm-rag--agentic-systems-20252026) · [10. LLD](#10-high-frequency-low-level-design-lld--concurrency-systems)
+**Quick Jump:** [1. FinTech (16/16)](#1-fintech-banking-trading--payments) · [2. Data Platforms (10/10)](#2-data-platforms-lakehouse-streaming--big-data-infrastructure) · [3. Storage & Security (9/9)](#3-backup-security-storage--core-infrastructure) · [4. Multi-Tenant SaaS (9/9)](#4-multi-tenant-saas-enterprise-platforms--cloud-workflows) · [5. E-Commerce (10/10)](#5-e-commerce-retail-inventory--logistics) · [6. Collab & Media (8/8)](#6-real-time-collaboration-creative-assets--media-streaming) · [7. Social & Geo (11/11)](#7-messaging-social-feeds-search--geospatial-systems) · [8. Distributed Blocks (10/10)](#8-core-distributed-systems-building-blocks) · [9. AI/LLM/RAG (12/12)](#9-modern-ai-llm-rag--agentic-systems-20252026) · [10. LLD (10/10)](#10-high-frequency-low-level-design-lld--concurrency-systems)
 
 ## Company Focus Quick-Index
 
@@ -197,6 +197,6 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 100 | ✅ | [Design a Shopping Cart, Checkout & Inventory Locking Engine (Optimistic vs. Pessimistic)](10-lld-and-concurrency/100-shopping-cart-checkout-inventory-locking-engine-lld.md) | Microsoft, Walmart, Amazon, Adobe | E-Commerce LLD |
 | 101 | ✅ | [Design an Extensible Multi-Provider Notification Service Framework (Fallback & Retries)](10-lld-and-concurrency/101-extensible-multi-provider-notification-framework-lld.md) | Walmart, Salesforce, JPMorgan Chase | Design Patterns & LLD |
 | 102 | ✅ | [Design a Splitwise / Multi-Tenant Expense Sharing & Settlement Service](10-lld-and-concurrency/102-splitwise-multi-tenant-expense-sharing-settlement-lld.md) | Adobe, Amazon, Intuit, JPMorgan Chase | FinTech OOD & LLD |
-| 103 | ⏳ | Design a Concurrent Elevator Control System | Apple, Amazon, Microsoft, Goldman Sachs | State Machine & LLD |
+| 103 | ✅ | [Design a Concurrent Elevator Control System](10-lld-and-concurrency/103-concurrent-elevator-control-system-lld.md) | Apple, Amazon, Microsoft, Goldman Sachs | State Machine & LLD |
 | 104 | ✅ | [Design a Sliding-Window Rate Limiter / Log Metrics Aggregator Data Structure](10-lld-and-concurrency/104-sliding-window-rate-limiter-log-metrics-aggregator-lld.md) | Goldman Sachs, Databricks, Rubrik, Apple | Systems Coding & LLD |
 | 105 | ✅ | [Design a Delivery Partner Matching & Order State Machine Service](10-lld-and-concurrency/105-delivery-partner-matching-order-state-machine-lld.md) | JPMorgan Chase, Salesforce, Amazon, Uber | Backend OOD & LLD |
