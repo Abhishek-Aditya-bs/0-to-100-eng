@@ -191,7 +191,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
 | 96 | ⏳ | Design a Concurrent Dependency-Graph Job Scheduler (Thread Pools & Topological Execution) | Rubrik, Adobe, Salesforce, Goldman Sachs | Concurrency & LLD |
-| 97 | ⏳ | Design a Thread-Safe In-Memory LRU / LFU Cache with TTL & Eviction Policies | Goldman Sachs, Adobe, Salesforce, Walmart, Apple, Databricks | Concurrency & LLD |
+| 97 | ✅ | [Design a Thread-Safe In-Memory LRU / LFU Cache with TTL & Eviction Policies](10-lld-and-concurrency/97-thread-safe-in-memory-lru-lfu-cache-ttl-lld.md) | Goldman Sachs, Adobe, Salesforce, Walmart, Apple, Databricks | Concurrency & LLD |
 | 98 | ✅ | [Design a Thread-Safe Bounded Blocking Queue & Custom Reader-Writer Lock from Scratch](10-lld-and-concurrency/98-thread-safe-bounded-blocking-queue-rw-lock-lld.md) | Rubrik, Goldman Sachs, Salesforce, Adobe | Systems Coding & Concurrency |
 | 99 | ✅ | [Design a Multi-Level Parking Lot / Contiguous Resource Allocation System](10-lld-and-concurrency/99-multi-level-parking-lot-contiguous-resource-allocation-lld.md) | Microsoft, Walmart, Adobe, Amazon, Rubrik | OOD & Concurrency LLD |
 | 100 | ✅ | [Design a Shopping Cart, Checkout & Inventory Locking Engine (Optimistic vs. Pessimistic)](10-lld-and-concurrency/100-shopping-cart-checkout-inventory-locking-engine-lld.md) | Microsoft, Walmart, Amazon, Adobe | E-Commerce LLD |
