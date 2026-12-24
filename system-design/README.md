@@ -199,4 +199,4 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 102 | ✅ | [Design a Splitwise / Multi-Tenant Expense Sharing & Settlement Service](10-lld-and-concurrency/102-splitwise-multi-tenant-expense-sharing-settlement-lld.md) | Adobe, Amazon, Intuit, JPMorgan Chase | FinTech OOD & LLD |
 | 103 | ⏳ | Design a Concurrent Elevator Control System | Apple, Amazon, Microsoft, Goldman Sachs | State Machine & LLD |
 | 104 | ✅ | [Design a Sliding-Window Rate Limiter / Log Metrics Aggregator Data Structure](10-lld-and-concurrency/104-sliding-window-rate-limiter-log-metrics-aggregator-lld.md) | Goldman Sachs, Databricks, Rubrik, Apple | Systems Coding & LLD |
-| 105 | ⏳ | Design a Delivery Partner Matching & Order State Machine Service | JPMorgan Chase, Salesforce, Amazon, Uber | Backend OOD & LLD |
+| 105 | ✅ | [Design a Delivery Partner Matching & Order State Machine Service](10-lld-and-concurrency/105-delivery-partner-matching-order-state-machine-lld.md) | JPMorgan Chase, Salesforce, Amazon, Uber | Backend OOD & LLD |
