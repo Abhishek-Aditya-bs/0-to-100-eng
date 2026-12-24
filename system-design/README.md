@@ -172,16 +172,16 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
 | 84 | ✅ | [Design a Production ChatGPT / Enterprise LLM Q&A Platform (Streaming, Context & Rate Limits)](09-ai-llm-rag-agentic-systems/84-production-chatgpt-enterprise-llm-qa-platform.md) | Google, Microsoft, Amazon, Meta, Apple | GenAI & LLM Serving |
-| 85 | ⏳ | Design a Permission-Aware Enterprise RAG Knowledge Search System (Hybrid Vector + BM25) | Microsoft, Meta, Google, Salesforce, Databricks | Enterprise RAG & Search |
-| 86 | ⏳ | Design an AI-Powered Financial Advisory & Classification API (Privacy, Hallucination Guardrails) | Intuit, JPMorgan Chase, Goldman Sachs | FinTech AI & Guardrails |
-| 87 | ⏳ | Design an Autonomous Agentic Customer Support & Refunds Orchestration System | Amazon, Salesforce, Intuit, Microsoft | Agentic AI & Workflows |
+| 85 | ✅ | [Design a Permission-Aware Enterprise RAG Knowledge Search System (Hybrid Vector + BM25)](09-ai-llm-rag-agentic-systems/85-permission-aware-enterprise-rag-knowledge-search.md) | Microsoft, Meta, Google, Salesforce, Databricks | Enterprise RAG & Search |
+| 86 | ✅ | [Design an AI-Powered Financial Advisory & Classification API (Privacy, Hallucination Guardrails)](09-ai-llm-rag-agentic-systems/86-ai-financial-advisory-classification-api-guardrails.md) | Intuit, JPMorgan Chase, Goldman Sachs | FinTech AI & Guardrails |
+| 87 | ✅ | [Design an Autonomous Agentic Customer Support & Refunds Orchestration System](09-ai-llm-rag-agentic-systems/87-autonomous-agentic-customer-support-refunds-orchestration.md) | Amazon, Salesforce, Intuit, Microsoft | Agentic AI & Workflows |
 | 88 | ✅ | [Design a Hybrid On-Device + Cloud Voice/AI Assistant (like Siri / Apple Intelligence)](09-ai-llm-rag-agentic-systems/88-hybrid-on-device-cloud-voice-ai-assistant-siri.md) | Apple, Google, Amazon | Edge-Cloud Privacy AI |
-| 89 | ⏳ | Design a Real-Time Multimodal Voice, Video & Screen-Context AI Assistant | Google, Microsoft, Meta, Apple | Multimodal AI Systems |
-| 90 | ⏳ | Design a Generative AI Image/Media Rendering & Caching Pipeline (like Adobe Firefly) | Adobe, Meta, Google, Apple | GenAI Media Infrastructure |
-| 91 | ⏳ | Design an LLM Inference Serving & Continuous Batching System (TTFT, KV Cache & Model Router) | Google, Meta, Amazon, Microsoft, Databricks | AI Inference Infrastructure |
+| 89 | ✅ | [Design a Real-Time Multimodal Voice, Video & Screen-Context AI Assistant](09-ai-llm-rag-agentic-systems/89-realtime-multimodal-voice-video-screen-ai-assistant.md) | Google, Microsoft, Meta, Apple | Multimodal AI Systems |
+| 90 | ✅ | [Design a Generative AI Image/Media Rendering & Caching Pipeline (like Adobe Firefly)](09-ai-llm-rag-agentic-systems/90-generative-ai-image-media-rendering-caching-firefly.md) | Adobe, Meta, Google, Apple | GenAI Media Infrastructure |
+| 91 | ✅ | [Design an LLM Inference Serving & Continuous Batching System (TTFT, KV Cache & Model Router)](09-ai-llm-rag-agentic-systems/91-llm-inference-serving-continuous-batching-kv-cache.md) | Google, Meta, Amazon, Microsoft, Databricks | AI Inference Infrastructure |
 | 92 | ✅ | [Design a Large-Scale Offline Batch ML Inference Pipeline with Progress-Aware Retries](09-ai-llm-rag-agentic-systems/92-large-scale-offline-batch-ml-inference-pipeline.md) | Google, Databricks, Amazon, Meta | ML Batch Infrastructure |
-| 93 | ⏳ | Design a Multi-Tenant Enterprise Copilot for Long-Document Analysis & Grounded Citations | Microsoft, Adobe, Salesforce, Intuit | Enterprise GenAI |
-| 94 | ⏳ | Design a Personalized Recommendation Engine (Candidate Generation, Ranking & Serving) | Amazon, Netflix, Google, Meta, Walmart | ML Recommendations |
+| 93 | ✅ | [Design a Multi-Tenant Enterprise Copilot for Long-Document Analysis & Grounded Citations](09-ai-llm-rag-agentic-systems/93-multi-tenant-enterprise-copilot-long-document-citations.md) | Microsoft, Adobe, Salesforce, Intuit | Enterprise GenAI |
+| 94 | ✅ | [Design a Personalized Recommendation Engine (Candidate Generation, Ranking & Serving)](09-ai-llm-rag-agentic-systems/94-personalized-recommendation-engine-candidate-ranking.md) | Amazon, Netflix, Google, Meta, Walmart | ML Recommendations |
 | 95 | ⏳ | Design an AI Content Moderation & Multi-Modal Document Classification Pipeline | Meta, Google, Amazon, Adobe, Intuit | Trust, Safety & AI Pipelines |
 
 ---
@@ -192,9 +192,9 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | :---: | :---: | :--- | :--- | :--- |
 | 96 | ⏳ | Design a Concurrent Dependency-Graph Job Scheduler (Thread Pools & Topological Execution) | Rubrik, Adobe, Salesforce, Goldman Sachs | Concurrency & LLD |
 | 97 | ⏳ | Design a Thread-Safe In-Memory LRU / LFU Cache with TTL & Eviction Policies | Goldman Sachs, Adobe, Salesforce, Walmart, Apple, Databricks | Concurrency & LLD |
-| 98 | ⏳ | Design a Thread-Safe Bounded Blocking Queue & Custom Reader-Writer Lock from Scratch | Rubrik, Goldman Sachs, Salesforce, Adobe | Systems Coding & Concurrency |
-| 99 | ⏳ | Design a Multi-Level Parking Lot / Contiguous Resource Allocation System | Microsoft, Walmart, Adobe, Amazon, Rubrik | OOD & Concurrency LLD |
-| 100 | ⏳ | Design a Shopping Cart, Checkout & Inventory Locking Engine (Optimistic vs. Pessimistic) | Microsoft, Walmart, Amazon, Adobe | E-Commerce LLD |
+| 98 | ✅ | [Design a Thread-Safe Bounded Blocking Queue & Custom Reader-Writer Lock from Scratch](10-lld-and-concurrency/98-thread-safe-bounded-blocking-queue-rw-lock-lld.md) | Rubrik, Goldman Sachs, Salesforce, Adobe | Systems Coding & Concurrency |
+| 99 | ✅ | [Design a Multi-Level Parking Lot / Contiguous Resource Allocation System](10-lld-and-concurrency/99-multi-level-parking-lot-contiguous-resource-allocation-lld.md) | Microsoft, Walmart, Adobe, Amazon, Rubrik | OOD & Concurrency LLD |
+| 100 | ✅ | [Design a Shopping Cart, Checkout & Inventory Locking Engine (Optimistic vs. Pessimistic)](10-lld-and-concurrency/100-shopping-cart-checkout-inventory-locking-engine-lld.md) | Microsoft, Walmart, Amazon, Adobe | E-Commerce LLD |
 | 101 | ⏳ | Design an Extensible Multi-Provider Notification Service Framework (Fallback & Retries) | Walmart, Salesforce, JPMorgan Chase | Design Patterns & LLD |
 | 102 | ⏳ | Design a Splitwise / Multi-Tenant Expense Sharing & Settlement Service | Adobe, Amazon, Intuit, JPMorgan Chase | FinTech OOD & LLD |
 | 103 | ⏳ | Design a Concurrent Elevator Control System | Apple, Amazon, Microsoft, Goldman Sachs | State Machine & LLD |
