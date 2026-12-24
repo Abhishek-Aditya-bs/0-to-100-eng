@@ -171,7 +171,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 
 | # | Status | Problem Statement | Companies | Category |
 | :---: | :---: | :--- | :--- | :--- |
-| 84 | ⏳ | Design a Production ChatGPT / Enterprise LLM Q&A Platform (Streaming, Context & Rate Limits) | Google, Microsoft, Amazon, Meta, Apple | GenAI & LLM Serving |
+| 84 | ✅ | [Design a Production ChatGPT / Enterprise LLM Q&A Platform (Streaming, Context & Rate Limits)](09-ai-llm-rag-agentic-systems/84-production-chatgpt-enterprise-llm-qa-platform.md) | Google, Microsoft, Amazon, Meta, Apple | GenAI & LLM Serving |
 | 85 | ⏳ | Design a Permission-Aware Enterprise RAG Knowledge Search System (Hybrid Vector + BM25) | Microsoft, Meta, Google, Salesforce, Databricks | Enterprise RAG & Search |
 | 86 | ⏳ | Design an AI-Powered Financial Advisory & Classification API (Privacy, Hallucination Guardrails) | Intuit, JPMorgan Chase, Goldman Sachs | FinTech AI & Guardrails |
 | 87 | ⏳ | Design an Autonomous Agentic Customer Support & Refunds Orchestration System | Amazon, Salesforce, Intuit, Microsoft | Agentic AI & Workflows |
@@ -179,7 +179,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 89 | ⏳ | Design a Real-Time Multimodal Voice, Video & Screen-Context AI Assistant | Google, Microsoft, Meta, Apple | Multimodal AI Systems |
 | 90 | ⏳ | Design a Generative AI Image/Media Rendering & Caching Pipeline (like Adobe Firefly) | Adobe, Meta, Google, Apple | GenAI Media Infrastructure |
 | 91 | ⏳ | Design an LLM Inference Serving & Continuous Batching System (TTFT, KV Cache & Model Router) | Google, Meta, Amazon, Microsoft, Databricks | AI Inference Infrastructure |
-| 92 | ⏳ | Design a Large-Scale Offline Batch ML Inference Pipeline with Progress-Aware Retries | Google, Databricks, Amazon, Meta | ML Batch Infrastructure |
+| 92 | ✅ | [Design a Large-Scale Offline Batch ML Inference Pipeline with Progress-Aware Retries](09-ai-llm-rag-agentic-systems/92-large-scale-offline-batch-ml-inference-pipeline.md) | Google, Databricks, Amazon, Meta | ML Batch Infrastructure |
 | 93 | ⏳ | Design a Multi-Tenant Enterprise Copilot for Long-Document Analysis & Grounded Citations | Microsoft, Adobe, Salesforce, Intuit | Enterprise GenAI |
 | 94 | ⏳ | Design a Personalized Recommendation Engine (Candidate Generation, Ranking & Serving) | Amazon, Netflix, Google, Meta, Walmart | ML Recommendations |
 | 95 | ⏳ | Design an AI Content Moderation & Multi-Modal Document Classification Pipeline | Meta, Google, Amazon, Adobe, Intuit | Trust, Safety & AI Pipelines |
