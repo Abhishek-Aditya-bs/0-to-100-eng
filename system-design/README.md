@@ -175,7 +175,7 @@ Comprehensive, interview-ready System Design & Low-Level Design (LLD) study guid
 | 85 | ⏳ | Design a Permission-Aware Enterprise RAG Knowledge Search System (Hybrid Vector + BM25) | Microsoft, Meta, Google, Salesforce, Databricks | Enterprise RAG & Search |
 | 86 | ⏳ | Design an AI-Powered Financial Advisory & Classification API (Privacy, Hallucination Guardrails) | Intuit, JPMorgan Chase, Goldman Sachs | FinTech AI & Guardrails |
 | 87 | ⏳ | Design an Autonomous Agentic Customer Support & Refunds Orchestration System | Amazon, Salesforce, Intuit, Microsoft | Agentic AI & Workflows |
-| 88 | ⏳ | Design a Hybrid On-Device + Cloud Voice/AI Assistant (like Siri / Apple Intelligence) | Apple, Google, Amazon | Edge-Cloud Privacy AI |
+| 88 | ✅ | [Design a Hybrid On-Device + Cloud Voice/AI Assistant (like Siri / Apple Intelligence)](09-ai-llm-rag-agentic-systems/88-hybrid-on-device-cloud-voice-ai-assistant-siri.md) | Apple, Google, Amazon | Edge-Cloud Privacy AI |
 | 89 | ⏳ | Design a Real-Time Multimodal Voice, Video & Screen-Context AI Assistant | Google, Microsoft, Meta, Apple | Multimodal AI Systems |
 | 90 | ⏳ | Design a Generative AI Image/Media Rendering & Caching Pipeline (like Adobe Firefly) | Adobe, Meta, Google, Apple | GenAI Media Infrastructure |
 | 91 | ⏳ | Design an LLM Inference Serving & Continuous Batching System (TTFT, KV Cache & Model Router) | Google, Meta, Amazon, Microsoft, Databricks | AI Inference Infrastructure |
