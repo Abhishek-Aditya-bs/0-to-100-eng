@@ -11,7 +11,7 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 | Track | Entry Point | Progress | Focus |
 | :--- | :--- | :---: | :--- |
 | **System Design (HLD + LLD)** | [`system-design/`](system-design/README.md) | **105 / 105** ✅ | Complete 105-guide staff-level interview library across 10 domains + Company Focus Index |
-| **LLM Engineering (2026)** | [`llm-engineering/`](llm-engineering/README.md) | **26 / 44** 🚧 | Mobile-friendly 0-to-100 LLM handbook: Foundations, MoE/MLA, FP4, GRPO, Blackwell/vLLM/SGLang & Agents |
+| **LLM Engineering (2026)** | [`llm-engineering/`](llm-engineering/README.md) | **35 / 44** 🚧 | Mobile-friendly 0-to-100 LLM handbook: Foundations, MoE/MLA, FP4, GRPO, Blackwell/vLLM/SGLang & Agents |
 | **Low-Level Design (LLD)** | [`lld/`](lld/README.md) | **10 / 10** ✅ | Class diagrams, design patterns, thread-safe concurrency primitives & production Java skeletons |
 | **Reading Docs & Notes** | [`reading-docs/`](reading-docs/README.md) | **2 Masterclasses** | Course-replacing deep-dive handbooks (Data Engineering/PySpark & Kubernetes) |
 | **DSA & LeetCode** | [`dsa-leetcode/`](dsa-leetcode/README.md) | Coming Soon | Algorithm pattern playbooks, complexity trade-offs & clean templates |
@@ -42,7 +42,9 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 │   ├── 02-modern-architectures/                   # Chapters 06-11 (6/6)
 │   ├── 03-pretraining-and-finetuning/             # Chapters 12-17 (6/6)
 │   ├── 04-alignment-and-reasoning/                # Chapters 18-22 (5/5)
-│   └── 05-gpu-systems-and-parallelism/            # Chapters 23-26 (4/4)
+│   ├── 05-gpu-systems-and-parallelism/            # Chapters 23-26 (4/4)
+│   ├── 06-inference-and-serving/                  # Chapters 27-30 (4/4)
+│   └── 07-rag-agents-and-context-engineering/     # Chapters 31-35 (5/5)
 ├── reading-docs/
 │   ├── README.md                                  # Reading docs index
 │   ├── 01-data-engineering-pyspark-...md          # Data Eng Masterclass

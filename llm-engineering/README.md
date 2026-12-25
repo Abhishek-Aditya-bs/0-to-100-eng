@@ -21,7 +21,7 @@ Built from scratch for **fast, addictive, single-flow reading on both GitHub Mob
 
 ---
 
-## Roadmap Progress (`26 / 44` — Phase 3 Complete ✅)
+## Roadmap Progress (`35 / 44` — Phase 4 Complete ✅)
 
 ### 01. Foundations (`01–05` — 5/5 ✅)
 | # | Chapter | Status |
@@ -69,22 +69,22 @@ Built from scratch for **fast, addictive, single-flow reading on both GitHub Mob
 | 25 | [5D Parallelism (DP, TP, PP, CP, Wide-EP) & Collectives](05-gpu-systems-and-parallelism/25-parallelism-5d-dp-tp-pp-cp-ep.md) | ✅ Done |
 | 26 | [Scaling Laws & Compute Unit Economics](05-gpu-systems-and-parallelism/26-scaling-laws-and-compute-economics.md) | ✅ Done |
 
-### 06. Inference & Serving (`27–30`)
+### 06. Inference & Serving (`27–30` — 4/4 ✅)
 | # | Chapter | Status |
 | :---: | :--- | :---: |
-| 27 | KV Cache, Prefill vs. Decode & PagedAttention | ⏳ Phase 4 |
-| 28 | Prefix Caching (RadixAttention), Chunked Prefill & Engines | ⏳ Phase 4 |
-| 29 | Prefill/Decode Disaggregation (Dynamo, Mooncake) & Routing | ⏳ Phase 4 |
-| 30 | Speculative Decoding (Medusa, EAGLE-3), MTP & dLLMs | ⏳ Phase 4 |
+| 27 | [KV Cache, Prefill vs. Decode & PagedAttention](06-inference-and-serving/27-kv-cache-prefill-decode-and-batching.md) | ✅ Done |
+| 28 | [Prefix Caching (RadixAttention), Chunked Prefill & Engines](06-inference-and-serving/28-prefix-caching-chunked-prefill-and-engines.md) | ✅ Done |
+| 29 | [Prefill/Decode Disaggregation (Dynamo, Mooncake) & Routing](06-inference-and-serving/29-prefill-decode-disaggregation-and-routing.md) | ✅ Done |
+| 30 | [Speculative Decoding (Medusa, EAGLE-3), MTP & dLLMs](06-inference-and-serving/30-speculative-decoding-and-parallel-generation.md) | ✅ Done |
 
-### 07. RAG, Agents & Context Engineering (`31–35`)
+### 07. RAG, Agents & Context Engineering (`31–35` — 5/5 ✅)
 | # | Chapter | Status |
 | :---: | :--- | :---: |
-| 31 | Modern RAG, Hybrid Search, ColBERT & GraphRAG | ⏳ Phase 4 |
-| 32 | Agent Architectures, Tool Use & Execution Harnesses | ⏳ Phase 4 |
-| 33 | Context Engineering, Compaction & Memory Systems | ⏳ Phase 4 |
-| 34 | Agent Protocols: MCP (Streamable HTTP), A2A & Agent Skills | ⏳ Phase 4 |
-| 35 | LLM & Agent Evaluation (Benchmarks, Judges & Traces) | ⏳ Phase 4 |
+| 31 | [Modern RAG, Hybrid Search, ColBERT & GraphRAG](07-rag-agents-and-context-engineering/31-modern-rag-hybrid-search-and-late-interaction.md) | ✅ Done |
+| 32 | [Agent Architectures, Tool Use & Execution Harnesses](07-rag-agents-and-context-engineering/32-agent-architectures-tool-use-and-harnesses.md) | ✅ Done |
+| 33 | [Context Engineering, Compaction & Memory Systems](07-rag-agents-and-context-engineering/33-context-engineering-and-memory-systems.md) | ✅ Done |
+| 34 | [Agent Protocols: MCP (Streamable HTTP), A2A & Agent Skills](07-rag-agents-and-context-engineering/34-agent-protocols-mcp-a2a-and-skills.md) | ✅ Done |
+| 35 | [LLM & Agent Evaluation (Benchmarks, Judges & Traces)](07-rag-agents-and-context-engineering/35-llm-and-agent-evaluation.md) | ✅ Done |
 
 ### 08. Diffusion, Vision & World Models (`36–39`)
 | # | Chapter | Status |
