@@ -21,7 +21,7 @@ Built from scratch for **fast, addictive, single-flow reading on both GitHub Mob
 
 ---
 
-## Roadmap Progress (`8 / 44` — Phase 1 Complete ✅)
+## Roadmap Progress (`17 / 44` — Phase 2 Complete ✅)
 
 ### 01. Foundations (`01–05` — 5/5 ✅)
 | # | Chapter | Status |
@@ -32,25 +32,25 @@ Built from scratch for **fast, addictive, single-flow reading on both GitHub Mob
 | 04 | [Positional Encoding & RoPE](01-foundations/04-positional-encoding-and-rope.md) | ✅ Done |
 | 05 | [The Training Loop, Loss & Backprop](01-foundations/05-training-loop-loss-and-backprop.md) | ✅ Done |
 
-### 02. Modern Architectures (`06–11` — 3/6)
+### 02. Modern Architectures (`06–11` — 6/6 ✅)
 | # | Chapter | Status |
 | :---: | :--- | :---: |
 | 06 | [Attention Variants: MHA, MQA, GQA & MLA](02-modern-architectures/06-attention-variants-mha-gqa-mla.md) | ✅ Done |
 | 07 | [Normalization, Activations & SwiGLU FFNs](02-modern-architectures/07-normalization-activations-and-ffn.md) | ✅ Done |
 | 08 | [Mixture of Experts (MoE) at Frontier Scale](02-modern-architectures/08-mixture-of-experts-moe.md) | ✅ Done |
-| 09 | Long Context, Sparse & Hybrid Linear/SSM Attention | ⏳ Phase 2 |
-| 10 | Decoding, Sampling & Structured Outputs | ⏳ Phase 2 |
-| 11 | Frontier Architecture Blueprints (2026) & Multimodal Omni | ⏳ Phase 2 |
+| 09 | [Long Context, Sparse & Hybrid Linear/SSM Attention](02-modern-architectures/09-long-context-sparse-and-hybrid-attention.md) | ✅ Done |
+| 10 | [Decoding, Sampling & Structured Outputs](02-modern-architectures/10-decoding-sampling-and-structured-outputs.md) | ✅ Done |
+| 11 | [Frontier Architecture Blueprints (2026) & Multimodal Omni](02-modern-architectures/11-frontier-architecture-blueprints-and-multimodal.md) | ✅ Done |
 
-### 03. Pretraining & Fine-Tuning (`12–17`)
+### 03. Pretraining & Fine-Tuning (`12–17` — 6/6 ✅)
 | # | Chapter | Status |
 | :---: | :--- | :---: |
-| 12 | Pretraining Data, Mid-Training & Synthetic Flywheels | ⏳ Phase 2 |
-| 13 | Optimizers (AdamW, Muon), LR Schedules & Stability | ⏳ Phase 2 |
-| 14 | Mixed Precision, FP8 & FP4 Numerics | ⏳ Phase 2 |
-| 15 | Post-Training Quantization (AWQ, GPTQ, FP8/FP4) | ⏳ Phase 2 |
-| 16 | SFT, On-Policy Distillation & PEFT (LoRA / QLoRA) | ⏳ Phase 2 |
-| 17 | Distributed Training at Scale (ZeRO, FSDP2, Checkpointing) | ⏳ Phase 2 |
+| 12 | [Pretraining Data, Mid-Training & Synthetic Flywheels](03-pretraining-and-finetuning/12-pretraining-data-midtraining-and-synthetic-data.md) | ✅ Done |
+| 13 | [Optimizers (AdamW, Muon), LR Schedules & Stability](03-pretraining-and-finetuning/13-optimizers-lr-schedules-and-stability.md) | ✅ Done |
+| 14 | [Mixed Precision, FP8 & FP4 Numerics](03-pretraining-and-finetuning/14-mixed-precision-fp8-and-fp4-numerics.md) | ✅ Done |
+| 15 | [Post-Training Quantization (AWQ, GPTQ, FP8/FP4)](03-pretraining-and-finetuning/15-post-training-quantization.md) | ✅ Done |
+| 16 | [SFT, On-Policy Distillation & PEFT (LoRA / QLoRA)](03-pretraining-and-finetuning/16-sft-distillation-and-peft-lora.md) | ✅ Done |
+| 17 | [Distributed Training at Scale (ZeRO, FSDP2, Checkpointing)](03-pretraining-and-finetuning/17-distributed-training-at-scale.md) | ✅ Done |
 
 ### 04. Alignment & Reasoning (`18–22`)
 | # | Chapter | Status |
