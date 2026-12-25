@@ -21,7 +21,7 @@ Built from scratch for **fast, addictive, single-flow reading on both GitHub Mob
 
 ---
 
-## Roadmap Progress (`17 / 44` — Phase 2 Complete ✅)
+## Roadmap Progress (`26 / 44` — Phase 3 Complete ✅)
 
 ### 01. Foundations (`01–05` — 5/5 ✅)
 | # | Chapter | Status |
@@ -52,22 +52,22 @@ Built from scratch for **fast, addictive, single-flow reading on both GitHub Mob
 | 16 | [SFT, On-Policy Distillation & PEFT (LoRA / QLoRA)](03-pretraining-and-finetuning/16-sft-distillation-and-peft-lora.md) | ✅ Done |
 | 17 | [Distributed Training at Scale (ZeRO, FSDP2, Checkpointing)](03-pretraining-and-finetuning/17-distributed-training-at-scale.md) | ✅ Done |
 
-### 04. Alignment & Reasoning (`18–22`)
+### 04. Alignment & Reasoning (`18–22` — 5/5 ✅)
 | # | Chapter | Status |
 | :---: | :--- | :---: |
-| 18 | RLHF, Reward Modeling & PPO | ⏳ Phase 3 |
-| 19 | Offline Preference Optimization (DPO, SimPO, KTO) | ⏳ Phase 3 |
-| 20 | Test-Time Compute & Reasoning Models | ⏳ Phase 3 |
-| 21 | RLVR, GRPO, DAPO, GSPO & Frontier Post-Training | ⏳ Phase 3 |
-| 22 | Agentic RL & Tool-Integrated Reasoning | ⏳ Phase 3 |
+| 18 | [RLHF, Reward Modeling & PPO](04-alignment-and-reasoning/18-rlhf-reward-models-and-ppo.md) | ✅ Done |
+| 19 | [Offline Preference Optimization (DPO, SimPO, KTO)](04-alignment-and-reasoning/19-preference-optimization-dpo-and-beyond.md) | ✅ Done |
+| 20 | [Test-Time Compute & Reasoning Models](04-alignment-and-reasoning/20-test-time-compute-and-reasoning-models.md) | ✅ Done |
+| 21 | [RLVR, GRPO, DAPO, GSPO & Frontier Post-Training](04-alignment-and-reasoning/21-rlvr-grpo-dapo-and-frontier-post-training.md) | ✅ Done |
+| 22 | [Agentic RL & Tool-Integrated Reasoning](04-alignment-and-reasoning/22-agentic-rl-and-tool-integrated-reasoning.md) | ✅ Done |
 
-### 05. GPU Systems & Parallelism (`23–26`)
+### 05. GPU Systems & Parallelism (`23–26` — 4/4 ✅)
 | # | Chapter | Status |
 | :---: | :--- | :---: |
-| 23 | GPU Architecture, HBM/SRAM & Hopper → Blackwell → Rubin | ⏳ Phase 3 |
-| 24 | Custom Kernels, Triton & FlashAttention-2/3/4 | ⏳ Phase 3 |
-| 25 | 5D Parallelism (DP, TP, PP, CP, Wide-EP) & Collectives | ⏳ Phase 3 |
-| 26 | Scaling Laws & Compute Unit Economics | ⏳ Phase 3 |
+| 23 | [GPU Architecture, HBM/SRAM & Hopper → Blackwell → Rubin](05-gpu-systems-and-parallelism/23-gpu-architecture-and-memory-hierarchy.md) | ✅ Done |
+| 24 | [Custom Kernels, Triton & FlashAttention-2/3/4](05-gpu-systems-and-parallelism/24-custom-kernels-triton-and-flashattention.md) | ✅ Done |
+| 25 | [5D Parallelism (DP, TP, PP, CP, Wide-EP) & Collectives](05-gpu-systems-and-parallelism/25-parallelism-5d-dp-tp-pp-cp-ep.md) | ✅ Done |
+| 26 | [Scaling Laws & Compute Unit Economics](05-gpu-systems-and-parallelism/26-scaling-laws-and-compute-economics.md) | ✅ Done |
 
 ### 06. Inference & Serving (`27–30`)
 | # | Chapter | Status |
