@@ -11,6 +11,7 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 | Track | Entry Point | Progress | Focus |
 | :--- | :--- | :---: | :--- |
 | **System Design (HLD + LLD)** | [`system-design/`](system-design/README.md) | **105 / 105** ✅ | Complete 105-guide staff-level interview library across 10 domains + Company Focus Index |
+| **LLM Engineering (2026)** | [`llm-engineering/`](llm-engineering/README.md) | **8 / 44** 🚧 | Mobile-friendly 0-to-100 LLM handbook: Foundations, MoE/MLA, FP4, GRPO, Blackwell/vLLM/SGLang & Agents |
 | **Low-Level Design (LLD)** | [`lld/`](lld/README.md) | **10 / 10** ✅ | Class diagrams, design patterns, thread-safe concurrency primitives & production Java skeletons |
 | **Reading Docs & Notes** | [`reading-docs/`](reading-docs/README.md) | **2 Masterclasses** | Course-replacing deep-dive handbooks (Data Engineering/PySpark & Kubernetes) |
 | **DSA & LeetCode** | [`dsa-leetcode/`](dsa-leetcode/README.md) | Coming Soon | Algorithm pattern playbooks, complexity trade-offs & clean templates |
@@ -35,6 +36,10 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 │   └── 10-lld-and-concurrency/                    # Guides 96-105 (10/10)
 ├── lld/
 │   └── README.md                                  # Curated LLD quick-index
+├── llm-engineering/
+│   ├── README.md                                  # Full 44-chapter 2026 LLM index
+│   ├── 01-foundations/                            # Chapters 01-05 (5/5)
+│   └── 02-modern-architectures/                   # Chapters 06-11 (3/6)
 ├── reading-docs/
 │   ├── README.md                                  # Reading docs index
 │   ├── 01-data-engineering-pyspark-...md          # Data Eng Masterclass

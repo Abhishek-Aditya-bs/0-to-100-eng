@@ -1,0 +1,119 @@
+# LLM Engineering — 0 to 100 Handbook (2026 Edition)
+
+> **A cohesive, zero-fluff engineering handbook for Senior Software Engineers** — from tokens and Transformers to FP4 training, GRPO/DAPO reasoning, Blackwell/vLLM/SGLang inference, Context Engineering, MCP/A2A agents, Diffusion/World Models, and Mechanistic Interpretability.
+
+Built from scratch for **fast, addictive, single-flow reading on both GitHub Mobile (iOS/Android) and Desktop**:
+- **Zero raw LaTeX** — clean Unicode & monospace math that never breaks on GitHub Mobile.
+- **Mobile-first ASCII diagrams** (`<= 70` chars wide) and compact `<= 4`-column trade-off tables.
+- **Senior SWE mental models** — every chapter opens with the real engineering bottleneck, connects directly to systems/hardware reality, and reflects **2025–2026 frontier practice**.
+- **Cross-linked with System Design** — pairs cleanly with [`system-design/09-ai-llm-rag-agentic-systems/`](../system-design/09-ai-llm-rag-agentic-systems) for full production HLD blueprints.
+
+---
+
+## Quick Reading Paths by Goal
+
+| Goal | Recommended Sequence |
+| :--- | :--- |
+| **Full 0-to-100 Mastery** | Read straight through: `01` → `44` |
+| **Inference & GPU Infra** | `03` → `06` → `08` → `15` → `23–30` |
+| **Agents, RAG & AI Apps** | `01` → `03` → `10` → `20` → `31–35` → `44` |
+| **Post-Training & Reasoning** | `05` → `16` → `18–22` → `35` → `40–42` |
+
+---
+
+## Roadmap Progress (`8 / 44` — Phase 1 Complete ✅)
+
+### 01. Foundations (`01–05` — 5/5 ✅)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 01 | [Tokenization & Embeddings](01-foundations/01-tokenization-and-embeddings.md) | ✅ Done |
+| 02 | [From RNNs to Self-Attention](01-foundations/02-from-rnns-to-attention.md) | ✅ Done |
+| 03 | [The Transformer Block End-to-End](01-foundations/03-the-transformer-block-end-to-end.md) | ✅ Done |
+| 04 | [Positional Encoding & RoPE](01-foundations/04-positional-encoding-and-rope.md) | ✅ Done |
+| 05 | [The Training Loop, Loss & Backprop](01-foundations/05-training-loop-loss-and-backprop.md) | ✅ Done |
+
+### 02. Modern Architectures (`06–11` — 3/6)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 06 | [Attention Variants: MHA, MQA, GQA & MLA](02-modern-architectures/06-attention-variants-mha-gqa-mla.md) | ✅ Done |
+| 07 | [Normalization, Activations & SwiGLU FFNs](02-modern-architectures/07-normalization-activations-and-ffn.md) | ✅ Done |
+| 08 | [Mixture of Experts (MoE) at Frontier Scale](02-modern-architectures/08-mixture-of-experts-moe.md) | ✅ Done |
+| 09 | Long Context, Sparse & Hybrid Linear/SSM Attention | ⏳ Phase 2 |
+| 10 | Decoding, Sampling & Structured Outputs | ⏳ Phase 2 |
+| 11 | Frontier Architecture Blueprints (2026) & Multimodal Omni | ⏳ Phase 2 |
+
+### 03. Pretraining & Fine-Tuning (`12–17`)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 12 | Pretraining Data, Mid-Training & Synthetic Flywheels | ⏳ Phase 2 |
+| 13 | Optimizers (AdamW, Muon), LR Schedules & Stability | ⏳ Phase 2 |
+| 14 | Mixed Precision, FP8 & FP4 Numerics | ⏳ Phase 2 |
+| 15 | Post-Training Quantization (AWQ, GPTQ, FP8/FP4) | ⏳ Phase 2 |
+| 16 | SFT, On-Policy Distillation & PEFT (LoRA / QLoRA) | ⏳ Phase 2 |
+| 17 | Distributed Training at Scale (ZeRO, FSDP2, Checkpointing) | ⏳ Phase 2 |
+
+### 04. Alignment & Reasoning (`18–22`)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 18 | RLHF, Reward Modeling & PPO | ⏳ Phase 3 |
+| 19 | Offline Preference Optimization (DPO, SimPO, KTO) | ⏳ Phase 3 |
+| 20 | Test-Time Compute & Reasoning Models | ⏳ Phase 3 |
+| 21 | RLVR, GRPO, DAPO, GSPO & Frontier Post-Training | ⏳ Phase 3 |
+| 22 | Agentic RL & Tool-Integrated Reasoning | ⏳ Phase 3 |
+
+### 05. GPU Systems & Parallelism (`23–26`)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 23 | GPU Architecture, HBM/SRAM & Hopper → Blackwell → Rubin | ⏳ Phase 3 |
+| 24 | Custom Kernels, Triton & FlashAttention-2/3/4 | ⏳ Phase 3 |
+| 25 | 5D Parallelism (DP, TP, PP, CP, Wide-EP) & Collectives | ⏳ Phase 3 |
+| 26 | Scaling Laws & Compute Unit Economics | ⏳ Phase 3 |
+
+### 06. Inference & Serving (`27–30`)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 27 | KV Cache, Prefill vs. Decode & PagedAttention | ⏳ Phase 4 |
+| 28 | Prefix Caching (RadixAttention), Chunked Prefill & Engines | ⏳ Phase 4 |
+| 29 | Prefill/Decode Disaggregation (Dynamo, Mooncake) & Routing | ⏳ Phase 4 |
+| 30 | Speculative Decoding (Medusa, EAGLE-3), MTP & dLLMs | ⏳ Phase 4 |
+
+### 07. RAG, Agents & Context Engineering (`31–35`)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 31 | Modern RAG, Hybrid Search, ColBERT & GraphRAG | ⏳ Phase 4 |
+| 32 | Agent Architectures, Tool Use & Execution Harnesses | ⏳ Phase 4 |
+| 33 | Context Engineering, Compaction & Memory Systems | ⏳ Phase 4 |
+| 34 | Agent Protocols: MCP (Streamable HTTP), A2A & Agent Skills | ⏳ Phase 4 |
+| 35 | LLM & Agent Evaluation (Benchmarks, Judges & Traces) | ⏳ Phase 4 |
+
+### 08. Diffusion, Vision & World Models (`36–39`)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 36 | Diffusion & Score Matching Intuition | ⏳ Phase 5 |
+| 37 | Flow Matching & Rectified Flows | ⏳ Phase 5 |
+| 38 | Vision Backbones: VAE, CLIP/SigLIP, DiT & MMDiT | ⏳ Phase 5 |
+| 39 | Video Generation & Interactive World Models | ⏳ Phase 5 |
+
+### 09. Deep RL Foundations (`40–42`)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 40 | MDPs, Imitation Learning & Policy Gradients | ⏳ Phase 5 |
+| 41 | Actor-Critic, PPO & Q-Learning | ⏳ Phase 5 |
+| 42 | Offline RL, Reward Learning & Exploration | ⏳ Phase 5 |
+
+### 10. Interpretability & Safety (`43–44`)
+| # | Chapter | Status |
+| :---: | :--- | :---: |
+| 43 | Mechanistic Interpretability, SAEs & Attribution Graphs | ⏳ Phase 5 |
+| 44 | AI Safety, Alignment Failure Modes & Agentic Security | ⏳ Phase 5 |
+
+---
+
+## Companion System Design Blueprints
+
+Already published in [`system-design/09-ai-llm-rag-agentic-systems/`](../system-design/09-ai-llm-rag-agentic-systems):
+- [84. Production ChatGPT / Enterprise LLM Q&A Platform](../system-design/09-ai-llm-rag-agentic-systems/84-production-chatgpt-enterprise-llm-qa-platform.md)
+- [85. Permission-Aware Enterprise RAG Knowledge Search](../system-design/09-ai-llm-rag-agentic-systems/85-permission-aware-enterprise-rag-knowledge-search.md)
+- [87. Autonomous Agentic Customer Support & Orchestration](../system-design/09-ai-llm-rag-agentic-systems/87-autonomous-agentic-customer-support-refunds-orchestration.md)
+- [91. LLM Inference Serving, Continuous Batching & KV Cache](../system-design/09-ai-llm-rag-agentic-systems/91-llm-inference-serving-continuous-batching-kv-cache.md)
+- [93. Multi-Tenant Enterprise Copilot & Long-Document Citations](../system-design/09-ai-llm-rag-agentic-systems/93-multi-tenant-enterprise-copilot-long-document-citations.md)
