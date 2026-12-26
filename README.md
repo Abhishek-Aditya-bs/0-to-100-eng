@@ -11,7 +11,7 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 | Track | Entry Point | Progress | Focus |
 | :--- | :--- | :---: | :--- |
 | **System Design (HLD + LLD)** | [`system-design/`](system-design/README.md) | **105 / 105** ✅ | Complete 105-guide staff-level interview library across 10 domains + Company Focus Index |
-| **LLM Engineering (2026)** | [`llm-engineering/`](llm-engineering/README.md) | **35 / 44** 🚧 | Mobile-friendly 0-to-100 LLM handbook: Foundations, MoE/MLA, FP4, GRPO, Blackwell/vLLM/SGLang & Agents |
+| **LLM Engineering (2026)** | [`llm-engineering/`](llm-engineering/README.md) | **44 / 44** ✅ | Mobile-friendly 0-to-100 LLM handbook: Foundations, MoE/MLA, FP4, GRPO, Blackwell/vLLM/SGLang, Agents & Safety |
 | **Low-Level Design (LLD)** | [`lld/`](lld/README.md) | **10 / 10** ✅ | Class diagrams, design patterns, thread-safe concurrency primitives & production Java skeletons |
 | **Reading Docs & Notes** | [`reading-docs/`](reading-docs/README.md) | **2 Masterclasses** | Course-replacing deep-dive handbooks (Data Engineering/PySpark & Kubernetes) |
 | **DSA & LeetCode** | [`dsa-leetcode/`](dsa-leetcode/README.md) | Coming Soon | Algorithm pattern playbooks, complexity trade-offs & clean templates |
@@ -44,7 +44,10 @@ Built for crisp reading on both **desktop browsers** and the **GitHub mobile app
 │   ├── 04-alignment-and-reasoning/                # Chapters 18-22 (5/5)
 │   ├── 05-gpu-systems-and-parallelism/            # Chapters 23-26 (4/4)
 │   ├── 06-inference-and-serving/                  # Chapters 27-30 (4/4)
-│   └── 07-rag-agents-and-context-engineering/     # Chapters 31-35 (5/5)
+│   ├── 07-rag-agents-and-context-engineering/     # Chapters 31-35 (5/5)
+│   ├── 08-diffusion-vision-and-world-models/      # Chapters 36-39 (4/4)
+│   ├── 09-deep-rl-foundations/                    # Chapters 40-42 (3/3)
+│   └── 10-interpretability-and-safety/            # Chapters 43-44 (2/2)
 ├── reading-docs/
 │   ├── README.md                                  # Reading docs index
 │   ├── 01-data-engineering-pyspark-...md          # Data Eng Masterclass
@@ -70,6 +73,25 @@ Browse every individual problem statement and the **Company Focus Quick-Index** 
 | 08 | **Core Distributed Systems Building Blocks** | `74–83` | **10 / 10** ✅ | [Index](system-design/README.md#8-core-distributed-systems-building-blocks) · [Folder](system-design/08-core-distributed-systems) |
 | 09 | **Modern AI, LLM, RAG & Agentic Systems (2025–2026)** | `84–95` | **12 / 12** ✅ | [Index](system-design/README.md#9-modern-ai-llm-rag--agentic-systems-20252026) · [Folder](system-design/09-ai-llm-rag-agentic-systems) |
 | 10 | **High-Frequency LLD & Concurrency Systems** | `96–105` | **10 / 10** ✅ | [Index](system-design/README.md#10-high-frequency-low-level-design-lld--concurrency-systems) · [Folder](system-design/10-lld-and-concurrency) |
+
+---
+
+## LLM Engineering Handbook (`44 / 44` — 100% ✅, 2026 Edition)
+
+Browse every chapter and goal-based reading path in [`llm-engineering/README.md`](llm-engineering/README.md). Zero raw LaTeX — engineered for crisp single-flow reading on GitHub Mobile and Desktop.
+
+| # | Track | Chapters | Done | Folder |
+| :---: | :--- | :---: | :---: | :--- |
+| 01 | **Foundations** (Tokens, Attention, Transformer, RoPE, Backprop) | `01–05` | **5 / 5** ✅ | [Browse](llm-engineering/01-foundations) |
+| 02 | **Modern Architectures** (GQA/MLA, SwiGLU, MoE, Sparse/Hybrid, Omni) | `06–11` | **6 / 6** ✅ | [Browse](llm-engineering/02-modern-architectures) |
+| 03 | **Pretraining & Fine-Tuning** (Data, Muon, FP8/FP4, PTQ, LoRA, FSDP2) | `12–17` | **6 / 6** ✅ | [Browse](llm-engineering/03-pretraining-and-finetuning) |
+| 04 | **Alignment & Reasoning** (RLHF/PPO, DPO, Test-Time Compute, GRPO/DAPO, Agentic RL) | `18–22` | **5 / 5** ✅ | [Browse](llm-engineering/04-alignment-and-reasoning) |
+| 05 | **GPU Systems & Parallelism** (Hopper→Rubin, Triton/FA-4, 5D/Wide-EP, Economics) | `23–26` | **4 / 4** ✅ | [Browse](llm-engineering/05-gpu-systems-and-parallelism) |
+| 06 | **Inference & Serving** (PagedAttention, RadixAttention, P/D Disagg, EAGLE-3/dLLMs) | `27–30` | **4 / 4** ✅ | [Browse](llm-engineering/06-inference-and-serving) |
+| 07 | **RAG, Agents & Context Engineering** (Hybrid/ColBERT, Harnesses, Memory, MCP/A2A, Evals) | `31–35` | **5 / 5** ✅ | [Browse](llm-engineering/07-rag-agents-and-context-engineering) |
+| 08 | **Diffusion, Vision & World Models** (Diffusion, Flow Matching, DiT/MMDiT, Video/Genie) | `36–39` | **4 / 4** ✅ | [Browse](llm-engineering/08-diffusion-vision-and-world-models) |
+| 09 | **Deep RL Foundations** (MDPs/PG, Actor-Critic/PPO/SAC, Offline RL & Exploration) | `40–42` | **3 / 3** ✅ | [Browse](llm-engineering/09-deep-rl-foundations) |
+| 10 | **Interpretability & Safety** (SAEs/Attribution Graphs, Alignment & Agentic Security) | `43–44` | **2 / 2** ✅ | [Browse](llm-engineering/10-interpretability-and-safety) |
 
 ---
 

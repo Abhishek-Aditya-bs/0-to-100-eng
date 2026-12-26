@@ -21,7 +21,7 @@ Built from scratch for **fast, addictive, single-flow reading on both GitHub Mob
 
 ---
 
-## Roadmap Progress (`35 / 44` — Phase 4 Complete ✅)
+## Roadmap Progress (`44 / 44` — 100% Complete ✅)
 
 ### 01. Foundations (`01–05` — 5/5 ✅)
 | # | Chapter | Status |
@@ -86,26 +86,26 @@ Built from scratch for **fast, addictive, single-flow reading on both GitHub Mob
 | 34 | [Agent Protocols: MCP (Streamable HTTP), A2A & Agent Skills](07-rag-agents-and-context-engineering/34-agent-protocols-mcp-a2a-and-skills.md) | ✅ Done |
 | 35 | [LLM & Agent Evaluation (Benchmarks, Judges & Traces)](07-rag-agents-and-context-engineering/35-llm-and-agent-evaluation.md) | ✅ Done |
 
-### 08. Diffusion, Vision & World Models (`36–39`)
+### 08. Diffusion, Vision & World Models (`36–39` — 4/4 ✅)
 | # | Chapter | Status |
 | :---: | :--- | :---: |
-| 36 | Diffusion & Score Matching Intuition | ⏳ Phase 5 |
-| 37 | Flow Matching & Rectified Flows | ⏳ Phase 5 |
-| 38 | Vision Backbones: VAE, CLIP/SigLIP, DiT & MMDiT | ⏳ Phase 5 |
-| 39 | Video Generation & Interactive World Models | ⏳ Phase 5 |
+| 36 | [Diffusion & Score Matching Intuition](08-diffusion-vision-and-world-models/36-diffusion-and-score-matching-intuition.md) | ✅ Done |
+| 37 | [Flow Matching & Rectified Flows](08-diffusion-vision-and-world-models/37-flow-matching-and-rectified-flows.md) | ✅ Done |
+| 38 | [Vision Backbones: VAE, CLIP/SigLIP, DiT & MMDiT](08-diffusion-vision-and-world-models/38-vision-architectures-vae-clip-dit-and-guidance.md) | ✅ Done |
+| 39 | [Video Generation & Interactive World Models](08-diffusion-vision-and-world-models/39-video-generation-and-world-models.md) | ✅ Done |
 
-### 09. Deep RL Foundations (`40–42`)
+### 09. Deep RL Foundations (`40–42` — 3/3 ✅)
 | # | Chapter | Status |
 | :---: | :--- | :---: |
-| 40 | MDPs, Imitation Learning & Policy Gradients | ⏳ Phase 5 |
-| 41 | Actor-Critic, PPO & Q-Learning | ⏳ Phase 5 |
-| 42 | Offline RL, Reward Learning & Exploration | ⏳ Phase 5 |
+| 40 | [MDPs, Imitation Learning & Policy Gradients](09-deep-rl-foundations/40-mdps-imitation-and-policy-gradients.md) | ✅ Done |
+| 41 | [Actor-Critic, PPO & Q-Learning](09-deep-rl-foundations/41-actor-critic-ppo-and-q-learning.md) | ✅ Done |
+| 42 | [Offline RL, Reward Learning & Exploration](09-deep-rl-foundations/42-offline-rl-reward-learning-and-exploration.md) | ✅ Done |
 
-### 10. Interpretability & Safety (`43–44`)
+### 10. Interpretability & Safety (`43–44` — 2/2 ✅)
 | # | Chapter | Status |
 | :---: | :--- | :---: |
-| 43 | Mechanistic Interpretability, SAEs & Attribution Graphs | ⏳ Phase 5 |
-| 44 | AI Safety, Alignment Failure Modes & Agentic Security | ⏳ Phase 5 |
+| 43 | [Mechanistic Interpretability, SAEs & Attribution Graphs](10-interpretability-and-safety/43-mechanistic-interpretability-circuits-and-saes.md) | ✅ Done |
+| 44 | [AI Safety, Alignment Failure Modes & Agentic Security](10-interpretability-and-safety/44-ai-safety-alignment-failure-modes-and-agent-security.md) | ✅ Done |
 
 ---
 
