@@ -1,10 +1,10 @@
-# Technical Reading Docs & Notes
+# Reading Docs
 
-Deep-dive engineering guides, architecture handbooks, distributed systems papers, databases, and systems notes.
+← [0-to-100-eng](../README.md)
 
-## Published Docs
+Long-form engineering masterclasses and infrastructure handbooks.
 
-| # | Guide | Focus Areas |
+| # | Guide | Coverage |
 | :---: | :--- | :--- |
-| 01 | [Distributed Data Engineering, PySpark, Hadoop, Iceberg & Talend Migrations](01-data-engineering-pyspark-hadoop-iceberg-talend-masterclass.md) | PySpark Internals, Hadoop (HDFS/YARN), Hive vs. Iceberg V3, Talend -> PySpark Migration, Databricks vs. Snowflake, Airflow 3.0 / dbt / Flink |
-| 02 | [Kubernetes Zero-to-Production Masterclass (Internals, Helm v4, Networking, GitOps & AI/GPU)](02-kubernetes-zero-to-production-masterclass.md) | Control Plane & etcd, Workloads & Lifecycle, eBPF/Cilium & Gateway API, Istio Ambient, Helm v4 & Argo CD GitOps, Karpenter/KEDA, RBAC/Security, K8s v1.32–v1.38 & AI/DRA/Kueue |
+| 01 | [Data Engineering, PySpark, Iceberg & Talend Migrations](01-data-engineering-pyspark-hadoop-iceberg-talend-masterclass.md) | PySpark internals, HDFS/YARN, Hive vs Iceberg V3, Databricks vs Snowflake, Airflow / dbt / Flink |
+| 02 | [Kubernetes Zero-to-Production Masterclass](02-kubernetes-zero-to-production-masterclass.md) | Control plane & etcd, Cilium/eBPF, Istio Ambient, Helm v4, Argo CD, Karpenter/KEDA, RBAC, AI/GPU (DRA, Kueue) |
