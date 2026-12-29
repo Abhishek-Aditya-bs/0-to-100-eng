@@ -10,7 +10,7 @@ A concise, mobile-friendly software engineering study hub covering System Design
 | **Low-Level Design (LLD)** | 10 concurrency & OOD guides with Java skeletons | [`lld/`](lld/README.md) |
 | **LLM Engineering** | 44 chapters: foundations, MoE, FP4, GRPO, GPU infra, serving & agents | [`llm-engineering/`](llm-engineering/README.md) |
 | **DSA & Algorithms** | 943 NeetCode (Java), 400 CSES (Java), 20 Core DS, 4 hard patterns, 26 algo chapters | [`dsa-leetcode/`](dsa-leetcode/README.md) |
-| **OS Fundamentals** | 22 Linux internals guides across 6 tracks (Tracks 01–02 live: Ch 01–09) | [`os-fundamentals/`](os-fundamentals/README.md) |
+| **OS Fundamentals** | 22 Linux internals guides across 6 tracks (Tracks 01–05 live: Ch 01–18) | [`os-fundamentals/`](os-fundamentals/README.md) |
 | **Reading Docs** | Data Engineering/PySpark & Kubernetes masterclasses | [`reading-docs/`](reading-docs/README.md) |
 
 ## Structure
