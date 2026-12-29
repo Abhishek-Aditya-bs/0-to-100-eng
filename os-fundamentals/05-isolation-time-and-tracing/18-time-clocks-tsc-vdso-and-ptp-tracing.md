@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 18 of 22 · Track: Isolation, Time & Tracing
+[← OS Fundamentals Index](../README.md) · Chapter 18 of 21 · Track: Isolation, Time & Tracing
 
 # 18. Time, Clocks (TSC/vDSO/PTP) & Tracing
 

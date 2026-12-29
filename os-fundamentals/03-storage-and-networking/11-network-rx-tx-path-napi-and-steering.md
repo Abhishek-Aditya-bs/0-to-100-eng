@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 11 of 22 · Track: Storage & Networking
+[← OS Fundamentals Index](../README.md) · Chapter 11 of 21 · Track: Storage & Networking
 
 # 11. Network RX/TX Path, NAPI & Packet Steering
 

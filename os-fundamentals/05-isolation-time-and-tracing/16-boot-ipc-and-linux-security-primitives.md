@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 16 of 22 · Track: Isolation, Time & Tracing
+[← OS Fundamentals Index](../README.md) · Chapter 16 of 21 · Track: Isolation, Time & Tracing
 
 # 16. Boot, IPC & Linux Security Primitives
 

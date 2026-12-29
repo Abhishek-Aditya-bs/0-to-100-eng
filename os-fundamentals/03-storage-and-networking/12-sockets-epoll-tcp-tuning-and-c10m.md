@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 12 of 22 · Track: Storage & Networking
+[← OS Fundamentals Index](../README.md) · Chapter 12 of 21 · Track: Storage & Networking
 
 # 12. Sockets, epoll, TCP Tuning & C10M
 

@@ -10,7 +10,7 @@ A concise, mobile-friendly software engineering study hub covering System Design
 | **Low-Level Design (LLD)** | 10 concurrency & OOD guides with Java skeletons | [`lld/`](lld/README.md) |
 | **LLM Engineering** | 44 chapters: foundations, MoE, FP4, GRPO, GPU infra, serving & agents | [`llm-engineering/`](llm-engineering/README.md) |
 | **DSA & Algorithms** | 943 NeetCode (Java), 400 CSES (Java), 20 Core DS, 4 hard patterns, 26 algo chapters | [`dsa-leetcode/`](dsa-leetcode/README.md) |
-| **OS Fundamentals** | 22 Linux internals guides across 6 tracks (Tracks 01–05 live: Ch 01–18) | [`os-fundamentals/`](os-fundamentals/README.md) |
+| **OS Fundamentals** | 21 Linux internals guides across 6 tracks: caches, EEVDF, `io_uring`, eBPF, tuning | [`os-fundamentals/`](os-fundamentals/README.md) |
 | **Reading Docs** | Data Engineering/PySpark & Kubernetes masterclasses | [`reading-docs/`](reading-docs/README.md) |
 
 ## Structure
@@ -21,6 +21,6 @@ A concise, mobile-friendly software engineering study hub covering System Design
 ├── lld/               # Quick index for the 10 LLD & concurrency guides
 ├── llm-engineering/   # 44-chapter LLM engineering handbook (10 tracks)
 ├── dsa-leetcode/      # NeetCode, Core DS, CSES, Hard Patterns & Advanced Algos
-├── os-fundamentals/   # 22-chapter Linux & OS internals handbook (6 tracks)
+├── os-fundamentals/   # 21-chapter Linux & OS internals handbook (6 tracks)
 └── reading-docs/      # Long-form infrastructure masterclasses
 ```

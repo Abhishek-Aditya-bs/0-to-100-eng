@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 14 of 22 · Track: eBPF & Kernel Bypass
+[← OS Fundamentals Index](../README.md) · Chapter 14 of 21 · Track: eBPF & Kernel Bypass
 
 # 14. eBPF, XDP & Kernel Observability
 

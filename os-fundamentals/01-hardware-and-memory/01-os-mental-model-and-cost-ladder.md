@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 01 of 22 · Track: Hardware & Memory Floor
+[← OS Fundamentals Index](../README.md) · Chapter 01 of 21 · Track: Hardware & Memory Floor
 
 # 01. The OS Mental Model & Cost Ladder
 

@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 04 of 22 · Track: Hardware & Memory Floor
+[← OS Fundamentals Index](../README.md) · Chapter 04 of 21 · Track: Hardware & Memory Floor
 
 # 04. Memory Allocators, Fragmentation & NUMA
 

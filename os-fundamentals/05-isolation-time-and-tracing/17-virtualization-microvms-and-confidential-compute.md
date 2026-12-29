@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 17 of 22 · Track: Isolation, Time & Tracing
+[← OS Fundamentals Index](../README.md) · Chapter 17 of 21 · Track: Isolation, Time & Tracing
 
 # 17. Virtualization, MicroVMs & Confidential Compute
 

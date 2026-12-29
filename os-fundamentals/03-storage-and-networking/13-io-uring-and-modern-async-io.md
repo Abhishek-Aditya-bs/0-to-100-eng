@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 13 of 22 · Track: Storage & Networking
+[← OS Fundamentals Index](../README.md) · Chapter 13 of 21 · Track: Storage & Networking
 
 # 13. io_uring & Modern Async I/O
 

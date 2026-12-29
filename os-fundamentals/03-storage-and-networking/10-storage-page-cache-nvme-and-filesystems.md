@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 10 of 22 · Track: Storage & Networking
+[← OS Fundamentals Index](../README.md) · Chapter 10 of 21 · Track: Storage & Networking
 
 # 10. Storage, Page Cache, NVMe & Filesystems
 

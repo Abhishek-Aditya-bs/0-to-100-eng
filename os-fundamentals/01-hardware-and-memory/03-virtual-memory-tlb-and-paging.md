@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 03 of 22 · Track: Hardware & Memory Floor
+[← OS Fundamentals Index](../README.md) · Chapter 03 of 21 · Track: Hardware & Memory Floor
 
 # 03. Virtual Memory, TLB & Paging
 

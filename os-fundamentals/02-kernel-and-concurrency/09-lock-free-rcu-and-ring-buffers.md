@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 09 of 22 · Track: Kernel & Concurrency
+[← OS Fundamentals Index](../README.md) · Chapter 09 of 21 · Track: Kernel & Concurrency
 
 # 09. Lock-Free Programming, RCU & Ring Buffers
 

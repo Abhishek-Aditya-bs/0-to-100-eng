@@ -2,13 +2,13 @@
 
 ← [0-to-100-eng](../README.md)
 
-22 concise, diagram-first chapters building Linux from the silicon up — cache lines, virtual memory, `task_struct`, Earliest Eligible Virtual Deadline First (EEVDF) scheduling, memory models, storage, networking, `io_uring`, eBPF, kernel bypass, tracing, and low-latency tuning.
+21 concise, diagram-first chapters building Linux from the silicon up — cache lines, virtual memory, `task_struct`, Earliest Eligible Virtual Deadline First (EEVDF) scheduling, memory models, storage, networking, `io_uring`, eBPF, kernel bypass, tracing, and low-latency tuning.
 
 > **Core identity:** `latency = work + interference`. Your profiler shows the first term; your p99.9 tail lives in the second. Every chapter takes ~12–15 minutes in one sitting, is formatted for both GitHub Mobile and Desktop, and targets modern production Linux (**6.12 / 6.18 / 7.3 LTS** and **7.4 mainline**, **JDK 25 LTS / JDK 27**).
 
 ```text
   ┌───────────────────────────────────────────────────┐
-  │ 06. Low-Latency, Labs & Drills  (Ch 19-22)        │
+  │ 06. Low-Latency, Labs & Drills  (Ch 19-21)        │
   ├───────────────────────────────────────────────────┤
   │ 05. Isolation, Time & Tracing   (Ch 16-18)        │
   ├───────────────────────────────────────────────────┤
@@ -24,9 +24,9 @@
 
 | Goal | Reading Path |
 | :--- | :--- |
-| Full Mastery | `01` → `22` |
+| Full Mastery | `01` → `21` |
 | Debug Service Tail Latency | `01` → `07` → `11` → `12` → `18` → `20` |
-| Senior Systems Interviews | `01` → `02` → `03` → `05` → `06` → `08` → `12` → `22` |
+| Senior Systems Interviews | `01` → `02` → `03` → `05` → `06` → `08` → `12` → `21` |
 | Low-Latency / HFT Track | `02` → `08` → `09` → `15` → `19` → `20` |
 
 ---
@@ -62,5 +62,4 @@
 ### 06. Low-Latency, Labs & Drills
 - [19. HFT Networking: Wire to Trade](06-low-latency-labs-and-drills/19-hft-networking-wire-to-trade.md)
 - [20. The Low-Latency Tuning Playbook](06-low-latency-labs-and-drills/20-low-latency-tuning-playbook.md)
-- [21. Hands-On Measurement Labs](06-low-latency-labs-and-drills/21-hands-on-measurement-labs.md)
-- [22. Senior Systems Interview Drills](06-low-latency-labs-and-drills/22-senior-systems-interview-drills.md)
+- [21. Measurement Recipes & Interview Drills](06-low-latency-labs-and-drills/21-measurement-recipes-and-interview-drills.md)

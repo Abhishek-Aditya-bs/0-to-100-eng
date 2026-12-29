@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 15 of 22 · Track: eBPF & Kernel Bypass
+[← OS Fundamentals Index](../README.md) · Chapter 15 of 21 · Track: eBPF & Kernel Bypass
 
 # 15. Kernel Bypass: DPDK, AF_XDP & SPDK
 

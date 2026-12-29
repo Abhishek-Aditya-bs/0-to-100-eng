@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 02 of 22 · Track: Hardware & Memory Floor
+[← OS Fundamentals Index](../README.md) · Chapter 02 of 21 · Track: Hardware & Memory Floor
 
 # 02. CPU Caches, Coherence & Data Layout
 

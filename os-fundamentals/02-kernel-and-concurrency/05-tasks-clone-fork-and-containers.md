@@ -1,4 +1,4 @@
-[← OS Fundamentals Index](../README.md) · Chapter 05 of 22 · Track: Kernel & Concurrency
+[← OS Fundamentals Index](../README.md) · Chapter 05 of 21 · Track: Kernel & Concurrency
 
 # 05. Tasks, clone/fork, COW & Containers
 
