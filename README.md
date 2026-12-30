@@ -13,18 +13,20 @@ A concise, mobile-friendly software engineering study hub covering System Design
 | **OS Fundamentals** | 21 Linux internals guides across 6 tracks: caches, EEVDF, `io_uring`, eBPF, tuning | [`os-fundamentals/`](os-fundamentals/README.md) |
 | **HFT & Low-Latency** | 6 chapters: FPGAs, ITCH/OUCH/SBE, matching engines, White Rabbit, C++ & Java | [`hft-low-latency/`](hft-low-latency/README.md) |
 | **Advanced CS Frontiers** | 5 chapters: Calvin/Flexible Paxos, vectorized morsels, Orleans/Ray, TLA+/Quint, DST | [`cs-frontiers/`](cs-frontiers/README.md) |
+| **Concurrency & Parallelism** | 10 chapters: locks, JMM/C++26/Go/Rust, lock-free, Actors/CSP, Loom/Tokio, SIMD | [`concurrency-and-parallelism/`](concurrency-and-parallelism/README.md) |
 | **Reading Docs** | 6 masterclasses: Data Eng, K8s, DB Internals, Networking, Security, Platform/SRE | [`reading-docs/`](reading-docs/README.md) |
 
 ## Structure
 
 ```text
 0-to-100-eng/
-├── system-design/     # 105 HLD & LLD guides (10 domains)
-├── lld/               # Quick index for the 10 LLD & concurrency guides
-├── llm-engineering/   # 44-chapter LLM engineering handbook (10 tracks)
-├── dsa-leetcode/      # NeetCode, Core DS, CSES, Hard Patterns & Advanced Algos
-├── os-fundamentals/   # 21-chapter Linux & OS internals handbook (6 tracks)
-├── hft-low-latency/   # 6-chapter HFT, FPGA, LOB, branchless C++ & low-latency Java
-├── cs-frontiers/      # 5-chapter Modern Consensus, Vectorized Engines, Actors, TLA+ & DST
-└── reading-docs/      # 6 long-form systems & infrastructure masterclasses
+├── system-design/               # 105 HLD & LLD guides (10 domains)
+├── lld/                         # Quick index for the 10 LLD & concurrency guides
+├── llm-engineering/             # 44-chapter LLM engineering handbook (10 tracks)
+├── dsa-leetcode/                # NeetCode, Core DS, CSES, Hard Patterns & Advanced Algos
+├── os-fundamentals/             # 21-chapter Linux & OS internals handbook (6 tracks)
+├── hft-low-latency/             # 6-chapter HFT, FPGA, LOB, branchless C++ & low-latency Java
+├── cs-frontiers/                # 5-chapter Modern Consensus, Vectorized Engines, Actors, TLA+ & DST
+├── concurrency-and-parallelism/ # 10-chapter Memory Models, Lock-Free, Actors/CSP, Loom/Tokio & SIMD
+└── reading-docs/                # 6 long-form systems & infrastructure masterclasses
 ```
