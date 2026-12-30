@@ -14,6 +14,7 @@ A concise, mobile-friendly software engineering study hub covering System Design
 | **HFT & Low-Latency** | 6 chapters: FPGAs, ITCH/OUCH/SBE, matching engines, White Rabbit, C++ & Java | [`hft-low-latency/`](hft-low-latency/README.md) |
 | **Advanced CS Frontiers** | 5 chapters: Calvin/Flexible Paxos, vectorized morsels, Orleans/Ray, TLA+/Quint, DST | [`cs-frontiers/`](cs-frontiers/README.md) |
 | **Concurrency & Parallelism** | 10 chapters: locks, JMM/C++26/Go/Rust, lock-free, Actors/CSP, Loom/Tokio, SIMD | [`concurrency-and-parallelism/`](concurrency-and-parallelism/README.md) |
+| **Compilers & Runtimes** | 10 chapters: parsing, HM types, SSA, LLVM 22/MLIR, JIT/Leyden, ZGC/Wasm | [`compilers-and-runtimes/`](compilers-and-runtimes/README.md) |
 | **Reading Docs** | 6 masterclasses: Data Eng, K8s, DB Internals, Networking, Security, Platform/SRE | [`reading-docs/`](reading-docs/README.md) |
 
 ## Structure
@@ -28,5 +29,6 @@ A concise, mobile-friendly software engineering study hub covering System Design
 ├── hft-low-latency/             # 6-chapter HFT, FPGA, LOB, branchless C++ & low-latency Java
 ├── cs-frontiers/                # 5-chapter Modern Consensus, Vectorized Engines, Actors, TLA+ & DST
 ├── concurrency-and-parallelism/ # 10-chapter Memory Models, Lock-Free, Actors/CSP, Loom/Tokio & SIMD
+├── compilers-and-runtimes/      # 10-chapter Front-End, SSA, LLVM 22, JIT/Leyden, ZGC & Wasm
 └── reading-docs/                # 6 long-form systems & infrastructure masterclasses
 ```
