@@ -11,6 +11,7 @@ A concise, mobile-friendly software engineering study hub covering System Design
 | **LLM Engineering** | 44 chapters: foundations, MoE, FP4, GRPO, GPU infra, serving & agents | [`llm-engineering/`](llm-engineering/README.md) |
 | **DSA & Algorithms** | 943 NeetCode (Java), 400 CSES (Java), 20 Core DS, 4 hard patterns, 26 algo chapters | [`dsa-leetcode/`](dsa-leetcode/README.md) |
 | **OS Fundamentals** | 21 Linux internals guides across 6 tracks: caches, EEVDF, `io_uring`, eBPF, tuning | [`os-fundamentals/`](os-fundamentals/README.md) |
+| **HFT & Low-Latency** | 6 chapters: FPGAs, ITCH/OUCH/SBE, matching engines, White Rabbit, C++ & Java | [`hft-low-latency/`](hft-low-latency/README.md) |
 | **Reading Docs** | 6 masterclasses: Data Eng, K8s, DB Internals, Networking, Security, Platform/SRE | [`reading-docs/`](reading-docs/README.md) |
 
 ## Structure
@@ -22,5 +23,6 @@ A concise, mobile-friendly software engineering study hub covering System Design
 ├── llm-engineering/   # 44-chapter LLM engineering handbook (10 tracks)
 ├── dsa-leetcode/      # NeetCode, Core DS, CSES, Hard Patterns & Advanced Algos
 ├── os-fundamentals/   # 21-chapter Linux & OS internals handbook (6 tracks)
+├── hft-low-latency/   # 6-chapter HFT, FPGA, LOB, branchless C++ & low-latency Java
 └── reading-docs/      # 6 long-form systems & infrastructure masterclasses
 ```
